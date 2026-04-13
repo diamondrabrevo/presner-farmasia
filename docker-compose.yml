@@ -1,0 +1,15 @@
+services:
+  presner-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: presner-api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./datasets:/app/datasets
+    environment:
+      - TF_CPP_MIN_LOG_LEVEL=3
+      - OUTPUT_DIR=/app/data/output
+    restart: unless-stopped

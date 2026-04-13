@@ -1,0 +1,980 @@
+text,drug,dosage,form,route,strength,original_drug_name
+3 ampoules ophtalmo de poche,[],['3'],['ampoules'],['ophtalmo'],[],3 AMPOULES OPHTALMO DE POCHE
+3 ampoules p / ophtalmo metal,[],['3'],['ampoules'],[],[],3 AMPOULES P/OPHTALMO METAL
+ablept 300 mg gelules bte / 30,['ablept'],['30'],['gelules'],[],['300 mg'],ABLEPT 300MG GELULES BTE/30
+acarilbial sol 200 ml,['acarilbial'],['200 ml'],['sol'],[],[],ACARILBIAL SOL 200ML
+aceclopara 100 mg / 500 mg cpr b / 10 lincoln,"['lincoln', 'aceclopara']",[],[],[],"['500 mg', '100 mg']",ACECLOPARA 100MG/500MG CPR B/10 LINCOLN
+acticarbine cpr / 42,['acticarbine'],[],[],[],['42'],ACTICARBINE CPR/42
+acupan 20 mg sol inj amp /5,['acupan'],[],['sol'],[],['20 mg'],ACUPAN 20MG SOL INJ AMP/5
+adepal cpr 3 x 21,[],[],[],[],[],ADEPAL CPR3X21
+adione lp 10 mg / 10 mg cpr / 10,['adione lp'],[],[],[],['10 mg'],ADIONE LP 10MG/10MG CPR/10
+adipine 10 mg cpr / 30 ( amlodipine ),"['adipine', 'amlodipine']",[],[],[],"['10 mg', '30']",ADIPINE 10MG CPR/30 (Amlodipine)
+adipine 5 mg cpr / 30 ( amlodipine ),"['adipine', 'amlodipine']",['30'],[],[],['5 mg'],ADIPINE 5MG CPR/30 (Amlodipine)
+advil 400 mg cpr / 20,['advil'],['20'],[],[],['400 mg'],ADVIL 400MG CPR/20
+advil enf / nn sp 200 ml,['advil'],['200 ml'],[],['sp'],[],ADVIL ENF/NN SP 200ML
+aerius 5 mg cpr / 15,['aerius'],['15'],[],[],['5 mg'],AERIUS 5MG CPR/15
+aerius sp 60 ml,['aerius'],['60 ml'],[],[],[],AERIUS SP 60ML
+aftagel cooper t / 15 ml,[],['ml'],[],[],[],AFTAGEL COOPER T/15ML
+aiguille epicranienne 23 g bleu,[],[],[],[],[],AIGUILLE EPICRANIENNE 23G BLEU
+"aiguille pour stylo insul bd micro - fine 0,25 x 5 mm / 100",[],[],[],[],[],"AIGUILLE POUR STYLO INSUL BD Micro-Fine 0,25x5mm /100"
+albendazole 200 mg /5 ml s . b fl / 10 ml shifa,['albendazole'],['10 ml'],[],[],['200 mg /5 ml'],ALBENDAZOLE 200MG/5ML S.B FL/10ML SHIFA
+albendazole 400 mg cpr /1 shifa,['albendazole'],[],['shifa'],[],['400 mg'],ALBENDAZOLE 400MG CPR/1 SHIFA
+albendazole 400 mg cpr /2 x 10 ( deska ph ),['albendazole'],['10'],[],[],['400 mg'],ALBENDAZOLE 400MG CPR/2X10 (DESKA PH)
+albendazole 400 mg fl / 10 ml ( bendex ),['albendazole'],['10 ml'],[],[],['400 mg'],ALBENDAZOLE 400MG FL /10ML(BENDEX)
+albendazole ubi 400 mg bte / 50 blister de 1 cp,['albendazole'],"['50', '1']","['ubi', 'blister']",[],['400 mg'],ALBENDAZOLE UBI  400MG BTE/50 BLISTER DE 1CP
+alcool 70 plast 500 ml farmad,['alcool'],['500 ml'],[],[],['70'],ALCOOL 70 PLAST 500ML FARMAD
+alcool 90 plast 500 ml farmad,['alcool'],['500 ml'],[],[],['90'],ALCOOL 90 PLAST 500ML FARMAD
+aldacare albendazole 200 mg susp buv f / 10 ml m & s care,"['aldacare', 'albendazole']",[],"['susp', 'ml']",['buv'],['200 mg'],ALDACARE Albendazole 200mg susp buv f/10ml M&S CARE
+aldacare albendazole 400 mg cp /1 m & s care,"['aldacare', 'albendazole']",[],[],[],['400 mg'],ALDACARE Albendazole 400MG CP/1 M&S CARE
+aldomet 250 mg cpr / 30,['aldomet'],['30'],[],[],['250 mg'],ALDOMET 250MG CPR/30
+aldomet 500 mg cpr / 30,['aldomet'],['30'],[],[],['500 mg'],ALDOMET 500MG CPR/30
+alerid 5 mg /5 ml sp fl / 30 ml,['alerid'],['30 ml'],[],['sp fl'],['5 mg /5 ml'],ALERID 5MG/5ML SP FL/30ML
+"allergiflash 0,05 % coll unid / 0,3 ml b / 10",['allergiflash'],[],"['coll unid / 0,3 ml']",[],"['0,05 %']","ALLERGIFLASH 0,05% COLL UNID/0,3ML B/10"
+allergodil cy /6 ml,['allergodil'],[],['cy /6 ml'],[],[],ALLERGODIL CY/6ML
+allerzine sp 5 mg /5 ml fl / 100 ml ( cetirizine ),"['allerzine', 'cetirizine']",['100 ml'],"['fl', 'sp']",[],['5 mg /5 ml'],ALLERZINE SP 5MG/5ML FL/100ML (CETIRIZINE)
+alphagan 0.2 % cy /5 ml,['alphagan'],[],['cy /5 ml'],[],['0.2 %'],ALPHAGAN 0.2% CY/5ML
+alumin hyd 500 cpr / 10 x 10 ncpc,['alumin hyd'],[],[],[],['500'],ALUMIN HYD 500 CPR/10X10 NCPC
+alvityl cpr / 40,[],[],[],[],['40'],ALVITYL CPR/40
+alvityl defenses fl / 150 ml,['alvityl defenses'],['150 ml'],[],[],[],ALVITYL DEFENSES FL/150ML
+alvityl sp 150 ml n . f,['alvityl'],['150 ml'],[],['sp'],[],ALVITYL SP 150ML N.F
+alvityl tonus cpr eff / 20,[],[],[],[],[],ALVITYL TONUS CPR EFF/20
+alvityl veino draine gelule / 30,[],['30'],['gelule'],[],[],ALVITYL VEINO DRAINE GELULE/30
+amaday 5 mg cpr / 30,['amaday'],['30'],[],[],['5 mg'],AMADAY  5MG CPR/30
+amaday pl 10 mg /4 mg cpr bte / 30,['amaday'],['30'],[],['pl'],['10 mg /4 mg'],AMADAY PL 10MG/4MG CPR BTE/30
+amaday pl 10 mg /8 mg amlodipine / perindopril cp / 30,"['perindopril', 'amlodipine', 'amaday']",[],[],['pl'],"['30', '10 mg /8 mg']",AMADAY PL 10mg/8mg AMLODIPINE/PERINDOPRIL CP/30
+amaday pl 5/4 amlodipine / perindopril 5 mg /4 mg cpr / 30,"['perindopril', 'amlodipine']",[],[],['pl'],"['5 mg /4 mg', '30']",AMADAY PL 5/4 Amlodipine/Perindopril 5mg/4mg CPR /30
+amaryl m 2 mg / 500 mg cpr / 30,['amaryl'],['30'],[],[],"['500 mg', '2 mg']",AMARYL M 2MG/500MG CPR/30
+amfocin 1 g / 125 mg sachets bte / 12,['amfocin'],[],['sachets'],[],"['1 g', '125 mg']",AMFOCIN 1G/125MG  SACHETS BTE/12
+amifer junior 50 mg /5 ml sirop fl / 150 ml,['amifer junior'],['150 ml'],['sirop fl'],[],['50 mg /5 ml'],AMIFER JUNIOR 50MG/5ML SIROP FL/150ML 
+amlin 10 mg cpr /3 x 10,['amlin'],['10'],[],[],['10 mg'],AMLIN 10MG CPR/3X10
+amlin 5 mg cpr /3 x 10,['amlin'],['10'],[],[],['5 mg'],AMLIN 5MG CPR/3X10
+amlo - denk 10 mg cpr /5 x 10,['amlo - denk'],['10'],[],[],['10 mg'],AMLO-DENK 10MG CPR/5X10
+amloclass 10 mg amlodipine bte / 30,"['amloclass', 'amlodipine']",['30'],[],[],['10 mg'],AMLOCLASS 10MG Amlodipine bte/30
+amlodipine 5 mg cpr pell b / 30 deska,['amlodipine'],[],[],[],['5 mg'],AMLODIPINE 5MG CPR PELL B/30 DESKA
+amlong 10 mg cpr / 30,['amlong'],['30'],[],[],['10 mg'],AMLONG 10MG CPR/30
+amlopres 10 mg bte /3* 10,['amlopres'],[],[],[],['10 mg'],AMLOPRES 10MG BTE/3*10
+amlopres 5 mg cp bte / 30,['amlopres'],['30'],[],[],['5 mg'],AMLOPRES 5MG CP BTE/30
+amlor 5 mg gelu / 30,['amlor'],['30'],['gelu'],[],['5 mg'],AMLOR  5MG GELU/30
+amlozaar 5 mg / 50 mg cpr / 30,['amlozaar'],['30'],[],[],"['50 mg', '5 mg']",AMLOZAAR 5MG/50MG CPR/30
+amlozaar h ( losartan amlodipine hydrochlorothiazide ) cp / 30,"['hydrochlorothiazide', 'amlozaar', 'amlodipine']",[],[],[],[],AMLOZAAR H (Losartan Amlodipine Hydrochlorothiazide) cp/30
+amoxicilline 125 mg /5 ml fl / 60 ml deska ph,['amoxicilline'],['60 ml'],['fl'],"['ph', 'deska']",['125 mg /5 ml'],AMOXICILLINE 125MG/5ML FL/60ML DESKA PH
+amoxicilline 250 gel / 10 x 10 ncpc / hd,['amoxicilline'],['10'],[],[],"['250 gel /', '10']",AMOXICILLINE 250 GEL/10X10 NCPC/ HD
+amoxicilline 250 /5 ml sp 60 ml ncpc,['amoxicilline'],['60 ml'],[],['sp'],['250 /5 ml'],AMOXICILLINE 250/5ML SP 60ML NCPC
+amoxicilline 250 mg fl 60 ml deska ph,['amoxicilline'],['60 ml'],[],"['ph', 'deska']",['250 mg'],AMOXICILLINE 250MG FL 60ML DESKA PH
+amoxicilline 500 mg gel / 10 * 10 hd,['amoxicilline'],[],['gel'],[],['500 mg'],AMOXICILLINE 500MG GEL/10*10 HD
+amoxicilline 500 mg gel / 10 * 10 shifa,['amoxicilline'],['10'],['gel'],[],['500 mg'],AMOXICILLINE 500MG GEL/10*10 SHIFA
+amoxiclanic 500 mg / 125 mg cpr / 10 ncpc,['amoxiclanic'],['10'],[],[],"['500 mg', '125 mg']",AMOXICLANIC 500MG/125MG CPR/10 NCPC
+amoxiclav denk 1000 / 125 sach /8,['amoxiclav'],[],"['sach', 'denk']",[],['1000 / 125'],AMOXICLAV DENK 1000/125 SACH/8
+amoxiclav denk 1 g / 125 bte / 12 sachets,['amoxiclav'],['12'],"['sachets', 'denk']",[],['1 g / 125'],AMOXICLAV DENK 1G/125 BTE/12 SACHETS
+ampicilline 1 g inj fl /1 ncpc,['ampicilline'],[],[],[],['1 g'],AMPICILLINE 1G INJ FL/1 NCPC
+ampicilline 500 gelu / 10 x 10 ncpc,['ampicilline'],['10'],[],[],['500 gelu'],AMPICILLINE 500 GELU/10X10 NCPC
+ampicilline shifa 500 mg gelules bte / 10 x 10,['ampicilline'],['10'],"['shifa', 'gelules']",[],['500 mg'],AMPICILLINE SHIFA 500MG GELULES BTE/10X10
+ampimasy poudre 30 g,['ampimasy'],[],[],[],['30 g'],AMPIMASY POUDRE 30G
+ampoule halogene p / ophtalmo poche,"['halogene p / ophtalmo', 'ampoule']",[],[],[],[],AMPOULE HALOGENE P/OPHTALMO POCHE
+ampoule halogene p / otoscope poche,"['halogene', 'ampoule']",[],[],[],[],AMPOULE HALOGENE P/OTOSCOPE POCHE
+amva denk 5/ 160 mg bte / 28,['amva denk'],['28'],[],[],"['160 mg', '5/']",AMVA DENK 5/160 MG BTE/28
+anafranil 75 mg cpr pel / 20,['anafranil'],['20'],[],['pel'],['75 mg'],ANAFRANIL 75MG CPR PEL/20
+anastrozole denk 1 mg cpr b / 30,['anastrozole'],[],['denk'],[],['1 mg'],ANASTROZOLE DENK 1MG CPR B/30
+anginovag aerosol 10 ml,['anginovag'],['10 ml'],['aerosol'],[],[],ANGINOVAG AEROSOL 10ML
+angizaar 100 mg cpr b / 30 - microlabs,['angizaar'],[],[],[],['100 mg'],ANGIZAAR 100MG CPR B/30 - MICROLABS 
+angizaar 50 mg cpr / 30,['angizaar'],['30'],[],[],['50 mg'],ANGIZAAR 50MG CPR/30
+angizaar h cpr / 30,['angizaar'],[],[],[],['30'],ANGIZAAR H CPR/30
+anmol paracetamol sp 60 ml ciron drugs,"['paracetamol', 'anmol', 'ciron']",['60 ml'],[],['sp'],[],ANMOL  Paracetamol sp 60ml CIRON DRUGS
+antacid susp buv 120 ml deska,[],['120 ml'],[],[],[],ANTACID SUSP BUV 120ML DESKA 
+antalgex t paracetamol 325 mg tramadol 32.5 mg gel bte / 20,"['tramadol', 'antalgex t paracetamol']",['20'],['gel'],[],"['32.5 mg', '325 mg']",ANTALGEX T Paracetamol 325mg Tramadol 32.5mg gel bte/20
+anthel 200 mg /5 ml s . b fl / 10 ml,['anthel'],['10 ml'],[],[],['200 mg /5 ml'],ANTHEL 200MG/5ML S.B FL/10ML
+anthel 400 mg cpr / 25,['anthel'],['25'],[],[],['400 mg'],ANTHEL 400MG CPR/25
+anti - from pdre bte 50 g somalco,['somalco'],[],[],[],['50 g'],ANTI-FROM PDRE BTE 50G SOMALCO
+antibiomasy pdre orale sach 30 g,[],[],[],[],['30 g'],ANTIBIOMASY PDRE ORALE Sach 30G
+antithyrox 5 mg carbimazole cpr /3 x 10 macleods,"['carbimazole', 'antithyrox']",['10'],[],[],['5 mg'],ANTITHYROX 5MG CARBIMAZOLE CPR/3X10 MACLEODS
+apdrops cy 3 ml,[],['3 ml'],[],[],[],APDROPS CY 3ML
+apdyl h sp 100 ml,['apdyl'],['100 ml'],[],[],[],APDYL H SP 100ML
+applift sp f / 200 ml impact,[],[],[],[],[],APPLIFT SP F/200ML IMPACT
+aprovasc 150 mg / 10 mg cpr b / 28,['aprovasc'],[],[],[],"['150 mg', '10 mg']",APROVASC 150MG/10MG CPR B/28
+aprovasc 150 mg /5 mg cpr b / 28,['aprovasc'],[],[],[],['150 mg /5 mg'],APROVASC 150MG/5MG CPR B/28
+aprovasc 300 mg / 10 mg b / 28,['aprovasc'],[],[],[],"['10 mg', '300 mg']",APROVASC 300MG/10MG  B/28 
+aprovel 150 mg bte / 28,['aprovel'],['28'],[],[],['150 mg'],APROVEL 150MG BTE/28
+aprovel 300 mg cpr / 28,['aprovel'],['28'],[],[],['300 mg'],APROVEL 300MG CPR/28
+arbitel 40 mg cpr / 30,['arbitel'],['30'],[],[],['40 mg'],ARBITEL 40MG CPR/30
+arbitel 80 mg cpr / 30,['arbitel'],['30'],[],[],['80 mg'],ARBITEL 80MG CPR/30
+arbitel h 40 mg / 12 . mg cpr / 30,['arbitel h'],['30'],[],[],"['40 mg', '12 . mg']",ARBITEL H 40MG/12.MG CPR/30
+arbitel h 80 mg / 12.5 mg cpr / 30,['arbitel h'],['30'],[],[],"['12.5 mg', '80 mg']",ARBITEL H 80MG/12.5MG CPR/30
+artelac collyre 1.6 mg / 0.5 ml f / 10 ml,['artelac collyre'],[],[],[],['1.6 mg / 0.5 ml f / 10 ml'],ARTELAC COLLYRE 1.6MG/0.5ML F/10ML
+ascabiol sol 125 ml,['ascabiol'],['125 ml'],['sol'],[],[],ASCABIOL SOL 125ML
+aspegic 100 mg nn sach / 20,[],['20'],[],[],['100 mg'],ASPEGIC 100MG NN SACH/20
+ata ( aro tsimoka aretina ) sachets 10 g /8,['ata'],[],['sachets'],[],['10 g /8'],ATA (ARO TSIMOKA ARETINA) SACHETS 10g /8
+atarax 25 mg cpr / 30,['atarax'],['30'],[],[],['25 mg'],ATARAX  25MG CPR/30
+atenolol 50 mg cpr / 10 x 10 denk,['atenolol'],[],[],[],['50 mg'],ATENOLOL 50MG CPR/10X10 DENK
+atorfit 10 mg cpr / 30,['atorfit'],['30'],[],[],['10 mg'],ATORFIT 10MG CPR/30
+atorfit 20 mg crp / 30,['atorfit'],['30'],[],[],['20 mg'],ATORFIT 20MG CRP/30
+atropine 1 mg /1 ml amp inj / 10 ( ciron ),['atropine'],[],['amp'],[],['1 mg /1 ml'],ATROPINE 1MG/1ML AMP INJ /10 (CIRON)
+"atrovent 0,5 mg /1 ml ad sol inhunid b / 30",['atrovent'],[],[],['inhunid'],"['0,5 mg /1 ml ad sol']","ATROVENT 0,5MG/1ML AD SOL INHUNID B/30"
+atrovent adulte 0.5 mg /2 ml bte / 10,['atrovent'],['10'],[],[],['0.5 mg /2 ml'],ATROVENT ADULTE 0.5MG/2ML BTE/10
+augmentin 100 mg enf pps 60 ml,['augmentin'],['60 ml'],[],[],['100 mg'],AUGMENTIN 100MG ENF PPS 60ML
+augmentin 1 g ad sach / 12,['augmentin'],['12'],[],['sach'],['1 g'],AUGMENTIN 1G AD SACH/12
+augmentin 500 mg cpr / 16,['augmentin'],['16'],[],[],['500 mg'],AUGMENTIN 500MG CPR/16
+aureomycine specia 3% pom 15 g,['aureomycine specia'],[],[],['pom'],"['15 g', '3%']",AUREOMYCINE SPECIA 3% POM 15G
+aurother 20 mg / 120 mg cpr disp /6,['aurother'],[],[],[],"['120 mg', '20 mg']",AUROTHER 20MG/120MG CPR DISP/6
+aurother 40 mg / 240 mg cpr / 12,['aurother'],['12'],[],[],"['240 mg', '40 mg']",AUROTHER 40MG/240MG CPR/12
+aurothrin 500 mg cpr /3,['aurothrin'],[],[],[],['500 mg'],AUROTHRIN 500MG CPR/3
+avamys 27.5 mcg susp pulv nasal 120 doses,['avamys'],['120'],['susp'],"['pulv', 'nasal']",['27.5 mcg'],AVAMYS 27.5mcg SUSP PULV NASAL 120 DOSES
+avas 20 mg cpr / 30,['avas'],['30'],[],[],['20 mg'],AVAS 20MG CPR/30
+avas 40 mg cpr / 30,['avas'],['30'],[],[],['40 mg'],AVAS 40MG CPR/30
+avir ( aciclovir ) 5% creme tbe / 15 g ( lincoln ),['avir'],[],[],[],"['5%', '15']",AVIR (ACICLOVIR) 5% CREME TBE/15G (LINCOLN)
+azicure 250 mg azithromycine cp bte /6 macleods,"['azicure', 'azithromycine']",[],['macleods'],[],['250 mg'],AZICURE 250MG Azithromycine cp bte/6 MACLEODS
+azicure 500 mg azithromycine bte /3 macleods,"['azicure', 'azithromycine']",[],['macleods'],[],['500 mg'],AZICURE 500MG Azithromycine bte/3 MACLEODS
+azilide 500 mg cpr /3 ( azithromycine ),"['azilide', 'azithromycine']",[],[],[],['500 mg'],AZILIDE 500MG CPR/3 ( AZITHROMYCINE)
+aziron ( azithromycin ) 250 mg cpr /6 holden,['aziron'],[],[],[],['250 mg'],AZIRON (Azithromycin) 250MG CPR/6 HOLDEN
+bactoclav 1 g ( 875 mg + 125 mg ) cpr / 12,['bactoclav'],[],[],[],"['1 g', '125 mg', '875 mg']",BACTOCLAV 1G (875MG+125MG) CPR/12
+bactoclav 250 mg + 62.5 mg pps 100 ml,['bactoclav'],['100 ml'],[],[],"['250 mg', '62.5 mg']",BACTOCLAV 250MG+62.5MG PPS 100ML
+bactoclav 625 cpr / 20,['bactoclav'],['20'],[],[],['625'],BACTOCLAV 625 CPR/20
+bactoclav ds 100 / 12.5 pps fl / 100 ml,['bactoclav ds'],['100 ml'],[],[],['100 / 12.5 pps'],BACTOCLAV DS 100/12.5 PPS FL/100ML
+bactoderme creme t / 15 g,[],[],[],[],[],BACTODERME CREME T/15G
+bactrim ad cpr / 20,['bactrim'],[],[],[],['20'],BACTRIM AD CPR/20
+bande crepe 10 cmx 4 m orelia,[],[],[],[],[],BANDE CREPE 10CMX4M ORELIA
+bande de crepe 5 cmx 4 m orelia,[],[],[],[],[],BANDE DE CREPE 5CMX4M ORELIA
+bande de crepe 7.5 cmx 4 m orelia,[],[],[],[],[],BANDE DE CREPE 7.5CMX4M ORELIA
+baume relax capsule de 6 g diana,"['baume relax', 'diana']",[],['capsule'],[],['6 g'],BAUME RELAX CAPSULE DE 6G DIANA
+becilan 250 mg cpr sec b / 40,['becilan'],[],[],[],['250 mg'],BECILAN 250MG CPR SEC B/40
+beclate 250 mcg inh 200 doses,['beclate'],['200'],[],['inh'],['250 mcg'],BECLATE 250MCG INH 200 DOSES
+bedelix poudre sach / 30,[],['30'],[],[],[],BEDELIX POUDRE SACH/30
+bendex albendazole 400 mg cpr / 20,['bendex albendazole'],['20'],[],[],['400 mg'],BENDEX ALBENDAZOLE 400MG CPR/20
+benzoate de benzyle 1 l farmad,['benzoate de benzyle'],[],[],[],[],BENZOATE DE BENZYLE 1L FARMAD
+bepanthene 5% pom 30 g,['bepanthene'],[],[],['pom'],"['5%', '30 g']",BEPANTHENE 5% POM 30G
+berocca boost cpr eff bte / 20,[],[],[],[],[],BEROCCA BOOST CPR EFF BTE/20
+bet 0.1 % creme t / 15 g,[],[],[],[],['0.1 %'],BET 0.1% CREME T/15G
+betadine 10 % bain bouche 125 ml,['betadine'],['125 ml'],"['bain', 'bouche']",[],['10 %'],BETADINE 10% BAIN BOUCHE 125ML
+betadine 10 % dermique 125 ml,['betadine'],['125 ml'],[],['dermique'],['10 %'],BETADINE 10% DERMIQUE 125ML
+betadine 4% scrub 125 ml,['betadine'],['125 ml'],['scrub'],[],['4%'],BETADINE 4% SCRUB 125ML
+betaserc 24 mg cpr / 60,['betaserc'],[],[],[],"['60', '24 mg']",BETASERC 24MG CPR/60
+betneval 0.1 % creme 30 g,['betneval'],[],[],[],"['30 g', '0.1 %']",BETNEVAL 0.1% CREME 30G
+betneval pom 30 g,[],['30 g'],[],[],[],BETNEVAL POM 30G
+bevitine 100 mg inj bte /5,['bevitine'],[],[],[],['100 mg'],BEVITINE 100MG INJ BTE/5
+bevitine 250 mg cp bte / 20,['bevitine'],['20'],[],[],['250 mg'],BEVITINE 250MG CP BTE/20
+bi - penicilline 1 m ui fl /1 hd benzylpenicilline procaine,"['procaine', 'bi - penicilline', 'benzylpenicilline']",['1 m'],[],[],[],BI-PENICILLINE 1M UI FL/1 HD Benzylpenicilline Procaine
+biafine emulsion 186 g,['biafine'],[],['emulsion'],[],['186 g'],BIAFINE EMULSION 186G
+biafine emulsion 93 g,['biafine'],[],['emulsion'],[],['93 g'],BIAFINE EMULSION 93G
+biba sp 100 ml,[],['100 ml'],[],[],[],BIBA SP 100ML
+bicarbonate sodium cpf 250 g,['bicarbonate'],[],[],[],['250 g'],BICARBONATE SODIUM CPF 250G
+bilaxten 20 mg cpr / 10,['bilaxten'],[],[],[],['20 mg'],BILAXTEN 20MG CPR/10
+biofar calcium + vit d 3 cpr eff / 20,"['calcium', 'vit d', 'biofar']",[],[],[],[],BIOFAR CALCIUM + VIT D3 CPR EFF /20
+biofar calcium + magnesium cpr eff / 20,[],[],[],[],[],BIOFAR CALCIUM+MAGNESIUM CPR EFF/20
+biofar multivit 12 flavo cpr eff / 20 ( vitalite,['biofar multivit'],[],[],[],[],BIOFAR MULTIVIT 12 FLAVO CPR EFF/20 (VITALITE
+biofar multivit 12 mineraux cpr eff / 20,['multivit'],[],[],[],[],BIOFAR MULTIVIT 12 MINERAUX CPR EFF/20
+biofar vit ace + se + zinc cpr eff / 20,['vit'],[],[],[],[],BIOFAR VIT ACE+SE+ZINC CPR EFF/20
+biofar vit b complex cpr eff bte / 20,[],[],[],[],[],BIOFAR VIT B COMPLEX CPR EFF BTE/20
+biofar vit c 500 mg acerola bte / 20,"['acerola', 'biofar vit c']",['20'],[],[],['500 mg'],BIOFAR VIT C 500MG ACEROLA BTE/20
+biofar zinc + vitamine c cpr eff b / 20,"['zinc', 'biofar']",[],[],[],[],BIOFAR ZINC + VITAMINE C CPR EFF B/20
+bipreterax 5 mg / 1.25 mg cpr / 30,['bipreterax'],['30'],[],[],"['1.25 mg', '5 mg']",BIPRETERAX 5MG/1.25MG CPR/30
+biseptine sol ext fl / 100 ml,['biseptine'],['100 ml'],['sol'],[],[],BISEPTINE SOL EXT FL/100ML
+boite a pom + operc 50 ml blanc / 10,[],['50 ml'],[],[],[],BOITE A POM+OPERC 50ML BLANC/10
+bolinan cpr / 15,['bolinan'],[],[],[],['15'],BOLINAN CPR/15
+bom bom sp 100 ml,[],['100 ml'],[],[],[],BOM BOM SP 100ML
+broncathiol enf sp 125 ml,['broncathiol enf'],['125 ml'],[],[],[],BRONCATHIOL ENF SP 125ML
+buto - asma salbutamol 100 mcg inhaler 200 doses,"['buto - asma', 'salbutamol']",['200'],['inhaler'],[],['100 mcg'],BUTO-ASMA SALBUTAMOL 100MCG INHALER 200DOSES
+calcemil cp eff /8,['calcemil'],[],[],[],[],CALCEMIL CP EFF/8
+calci - fort + d 3 cpr / 20 ncpc,[],[],[],[],[],CALCI-FORT + D3 CPR/20 NCPC
+calcibronat 2 g cpr eff / 20,['calcibronat'],['20'],[],[],['2 g'],CALCIBRONAT 2G CPR EFF/20
+calcid - denk cpr / 20,[],[],[],[],[],CALCID-DENK CPR/20
+calcium active denk 500 mg cpr eff / 20,['calcium active denk'],['20'],[],[],['500 mg'],CALCIUM ACTIVE DENK 500MG CPR EFF/20
+calcium gluconate 10 % inj / 50 ncpc,['calcium gluconate'],['50'],[],['inj'],['10 %'],CALCIUM GLUCONATE 10% INJ/50 NCPC
+calcium masy pdre orale / 100 g inp,['calcium masy pdre'],[],[],"['inp', 'orale']",['100 g'],CALCIUM MASY PDRE ORALE/100g INP
+calcium + vit d 3 sirop fl / 150 ml shifa,"['calcium + vit d', 'sirop']",['150 ml'],[],[],[],CALCIUM+VIT D3  SIROP FL/150ML SHIFA
+calsource 500 mg cpr eff / 20 ( calcium sandoz ),['calsource'],['20'],[],[],['500 mg'],CALSOURCE 500MG CPR EFF/20 (Calcium Sandoz)
+candigen 1% creme t / 20 g,['candigen'],[],[],[],['1% creme t / 20 g'],CANDIGEN 1% CREME T/20G
+captopril 25 mg cpr / 10 x 10 ncpc,['captopril'],['10'],[],[],['25 mg'],CAPTOPRIL 25MG CPR/10X10 NCPC
+carbamazepine 200 mg cpr / 100 deska,['carbamazepine'],['100'],[],[],['200 mg'],CARBAMAZEPINE 200MG CPR/100 DESKA
+carbokof ad sp 100 ml,['carbokof'],['100 ml'],[],[],[],CARBOKOF AD SP 100ML
+carbokof enf sp 60 ml,['carbokof enf'],['60 ml'],[],[],[],CARBOKOF ENF SP 60ML
+carbosol 0.5 % collyre f / 10 ml,['carbosol'],['10 ml'],['collyre'],[],['0.5 %'],CARBOSOL 0.5% COLLYRE F/10ML
+"cardensiel 1,25 mg cpr / 30",['cardensiel'],['30'],[],[],"['1,25 mg']","CARDENSIEL 1,25MG CPR/30"
+cardensiel 10 mg bte / 30,['cardensiel'],['30'],[],[],['10 mg'],CARDENSIEL 10MG BTE/30
+cardensiel 5 mg bte / 30,['cardensiel'],['30'],[],[],['5 mg'],CARDENSIEL 5MG BTE/30
+cardiurine 50 mg / 25 mg cpr / 30,['cardiurine'],['30'],[],[],"['50 mg', '25 mg']",CARDIURINE 50MG/25MG CPR/30
+cartinex 500 mg bte / 30,['cartinex'],['30'],[],[],['500 mg'],CARTINEX 500MG BTE/30
+carvedi denk 25 mg cpr / 30,['carvedi denk'],['30'],[],[],['25 mg'],CARVEDI DENK 25 MG CPR/30
+"carvedi denk 6,25 mg cpr / 30",['carvedi'],['30'],[],[],"['6,25 mg']","CARVEDI DENK 6,25MG CPR /30"
+catapressan 0.15 mg cpr / 30,['catapressan'],['30'],[],[],['0.15 mg'],CATAPRESSAN 0.15MG CPR/30
+catheter + port 18 g vert unite,[],[],[],[],[],CATHETER +PORT 18G VERT UNITE
+catheter + port 22 g bleu unite suru,[],[],[],[],[],CATHETER+PORT 22G BLEU UNITE SURU
+cebesine cy /5 ml,['cebesine cy /5 ml'],[],[],[],[],CEBESINE CY/5ML
+ceepro 0.3 % ciprofloxacine collyre f / 10 ml lincoln,"['ceepro', 'ciprofloxacine']",[],['collyre f / 10 ml'],[],['0.3 %'],CEEPRO 0.3% Ciprofloxacine collyre  F/10ML LINCOLN
+cefix 200 mg cpr / 10 ( cipla ),['cefix'],[],[],[],['200 mg'],CEFIX 200MG CPR/10 (CIPLA)
+cefixime 100 ml /5 ml pps fl / 60 ml shifa ( orixim ),['cefixime'],['60 ml'],['pps'],[],['100 ml /5 ml'],CEFIXIME 100ML/5ML PPS FL/60ML SHIFA (ORIXIM)
+cefixime 200 mg bte / 10 ms care,['cefixime'],['10'],[],[],['200 mg'],CEFIXIME 200MG BTE/10 MS CARE
+cefixime 200 mg cpr / 10 ( deska ),['cefixime'],[],[],[],['200 mg'],CEFIXIME 200MG CPR/10 (DESKA)
+cefixime 200 mg cpr / 10 shifa ( orixim ),['cefixime'],['10'],[],[],['200 mg'],CEFIXIME 200MG CPR/10 SHIFA (ORIXIM)
+ceftriaxone 1 g inj b / 10 ncpc,['ceftriaxone'],[],[],[],['1 g'],CEFTRIAXONE 1G INJ B/10 NCPC
+ceftriaxone 1 g inj fl /1+ solv ( deska ph ),['ceftriaxone'],[],[],[],['1 g'],CEFTRIAXONE 1G INJ FL/1+ SOLV (DESKA PH)
+ceftriaxone 1 g inj fl /1+ solv ncpc,['ceftriaxone'],[],[],[],['1 g'],CEFTRIAXONE 1G INJ FL/1+SOLV NCPC
+celemin verre 500 ml otsuka pharma,['celemin verre'],['500 ml'],[],['pharma'],[],CELEMIN verre 500ML OTSUKA Pharma
+celepid 10 % verre 500 ml otsuka,['celepid'],['500 ml'],['verre'],[],['10 %'],CELEPID 10% verre 500ml OTSUKA
+celestene 0.5 mg gtte 30 ml,['celestene'],['30 ml'],['gtte'],[],['0.5 mg'],CELESTENE 0.5MG GTTE 30ML
+cerulyse gtte auric 10 ml,[],['10 ml'],[],[],[],CERULYSE GTTE AURIC 10ML
+charbon 500 mg cpr / 12 farmad,['charbon'],[],[],[],['500 mg'],CHARBON 500MG CPR/12 FARMAD
+charbon actif ncpc cpr bte / 10 * 10,[],[],[],[],[],CHARBON ACTIF NCPC  CPR BTE/10*10
+cheston cs sp fl / 60 ml ( cipla ),[],[],[],[],[],CHESTON CS SP FL/60ML (CIPLA)
+chlorphenamine 4 mg comp / 10 * 10 shifa,['chlorphenamine'],['10'],['shifa'],[],['4 mg'],CHLORPHENAMINE 4MG COMP/10*10 SHIFA
+chlorpheniramine 4 mg cpr / 10 x 10 ncpc,['chlorpheniramine'],['10'],[],[],['4 mg'],CHLORPHENIRAMINE 4MG CPR/10X10 NCPC
+chlorpheniramine sp fl / 100 ml ( ciron ),['chlorpheniramine'],[],['sp fl'],[],['100 ml'],CHLORPHENIRAMINE SP FL/100ML (CIRON)
+chondrosulf 400 mg gelule boite / 84,['chondrosulf'],['84'],['gelule'],[],['400 mg'],CHONDROSULF 400MG GELULE BOITE /84
+cimetidine 200 mg /2 ml amp inj / 10 ( deska ph ),['cimetidine'],[],['amp'],[],['200 mg /2 ml'],CIMETIDINE 200MG/2ML AMP INJ/10 (DESKA PH)
+cimetidine 400 mg bte / 20 ncpc,['cimetidine'],['20'],[],[],['400 mg'],CIMETIDINE 400MG BTE/20 NCPC
+cipcal ( ca + vitd 3) sp fl / 150 ml ( cipla ),['cipcal'],[],['sp fl / 150 ml'],[],[],CIPCAL (CA+VITD3) SP FL/150ML (CIPLA)
+ciprofloxacine 500 mg b / 10 x 10 ncpc,['ciprofloxacine'],['10'],[],[],['500 mg'],CIPROFLOXACINE 500MG B/10X10 NCPC
+ciprofloxacine 500 mg cpr 10 x 10 shifa,['ciprofloxacine'],['10'],['shifa'],[],['500 mg'],CIPROFLOXACINE 500MG CPR 10X10 SHIFA 
+ciprogen ( ciprofloxacine ) 500 mg cpr / 10 hold,"['ciprogen', 'ciprofloxacine']",[],[],[],['500 mg'],CIPROGEN (Ciprofloxacine) 500MG CPR/10 HOLD
+ciprozole fte ( 500 + 600 mg ) cpr / 10,['ciprozole'],[],[],[],"['600 mg', '500']",CIPROZOLE FTE (500+600MG) CPR/10
+cirovit sp fl / 100 ml ( ciron ),['cirovit'],['100 ml'],[],['sp'],[],CIROVIT SP FL/100ML (CIRON)
+citrate de betaine cpr eff / 20,['citrate de betaine'],[],[],[],[],CITRATE DE BETAINE CPR EFF /20
+clamoxyl 1 g cpr disp /6 x 2,['clamoxyl'],['2'],[],[],['1 g'],CLAMOXYL 1G CPR DISP/6X2
+clamoxyl 500 mg gelu / 12,['clamoxyl'],['12'],[],['gelu'],['500 mg'],CLAMOXYL 500MG GELU/12
+claricin 500 mg cpr / 10,['claricin'],['10'],[],[],['500 mg'],CLARICIN 500MG CPR/10
+clomid 50 mg cpr /5,['clomid'],[],[],[],['50 mg'],CLOMID 50MG CPR/5
+clotri - denk 100 mg cpr vagi /6,['clotri - denk'],[],[],[],['100 mg'],CLOTRI-DENK 100MG CPR VAGI/6
+clotrilin 1% creme t / 20 g,['clotrilin'],[],[],[],['1% creme t / 20 g'],CLOTRILIN 1% CREME T/20G
+clotrilin clotrimazole 100 mg cpr vag /6 lincoln,"['clotrilin', 'clotrimazole', 'lincoln']",[],[],[],['100 mg'],CLOTRILIN Clotrimazole 100mg cpr vag/6 LINCOLN
+clotrilin v 2% cr vag + appl t / 15 g lincoln,['clotrilin'],[],['appl'],[],['2%'],CLOTRILIN V 2% CR VAG+APPL T/15G  LINCOLN
+clovigel - n cpr vagi + applicateur /6,['clovigel'],[],[],[],[],CLOVIGEL-N CPR VAGI+APPLICATEUR/6
+cloxispa 250 mg sol buv fl / 60 ml,['cloxispa'],['60 ml'],['sol'],[],['250 mg'],CLOXISPA 250MG SOL BUV FL/60ML
+cloxispa 500 mg gelules bte / 10 * 10,['cloxispa'],[],['gelules'],[],['500 mg'],CLOXISPA 500MG GELULES BTE/10*10
+coaprovel 300 mg / 12.5 mg cpr / 28,['coaprovel'],['28'],[],[],"['12.5 mg', '300 mg']",COAPROVEL 300MG/12.5MG CPR/28
+codoliprane 400 mg ad sec cpr / 16,['codoliprane'],[],[],[],['400 mg'],CODOLIPRANE 400MG AD SEC CPR/16
+cofaid sirop 100 ml,"['cofaid', 'sirop']",[],[],[],['100 ml'],COFAID SIROP 100ML
+coffret magic set noir l,[],[],[],[],[],COFFRET MAGIC SET NOIR L
+coffret magic set noir m,[],[],[],[],[],COFFRET MAGIC SET NOIR M
+coffret magic set noir ml,[],[],[],[],[],COFFRET MAGIC SET NOIR ML
+coffret magic set noir s,[],[],[],[],[],COFFRET MAGIC SET NOIR S
+coffret magic set noir xl,[],[],[],[],[],COFFRET MAGIC SET NOIR XL
+coffret magic set noir xxl,[],[],[],[],[],COFFRET MAGIC SET NOIR XXL
+colchicine 1 mg cpr / 12 farmad,['colchicine'],[],[],[],['1 mg'],COLCHICINE 1MG CPR/12 FARMAD
+colicalm cpr / 20 farmad,[],[],[],[],[],COLICALM CPR/20 FARMAD
+combimal 525 mg cpr /3,['combimal'],[],[],[],['525 mg'],COMBIMAL 525MG CPR/3
+compres sterile 10 x 10 ( 40 x 40 ) orelia bte / 10,[],[],[],[],[],COMPRES STERILE 10X10 (40X40) ORELIA BTE/10
+compres sterile 10 x 10 ( 40 x 40 ) orelia bte / 100,[],[],[],[],[],COMPRES STERILE 10X10 (40X40) ORELIA BTE/100
+compress ster orelia 20 x 20 (5 x 5) / 10,[],[],[],[],[],COMPRESS STER ORELIA 20X20 (5x5) /10 
+compress ster orelia 30 x 30 ( 7.5 x 7.5 ) / 10,[],[],[],[],[],COMPRESS STER ORELIA 30X30 (7.5x7.5) /10 
+coquelusedal enf suppo / 10,['coquelusedal'],['10'],"['enf', 'suppo']",[],[],COQUELUSEDAL ENF SUPPO/10
+coquelusedal nn suppos / 10,['coquelusedal'],[],[],[],[],COQUELUSEDAL NN suppos/10
+coquelusedal parac 250 mg enf sup / 10,['coquelusedal'],['10'],[],[],['250 mg'],COQUELUSEDAL PARAC 250MG ENF SUP/10
+cordarone 200 mg cpr sec / 30,['cordarone'],['30'],[],[],['200 mg'],CORDARONE 200MG CPR SEC/30
+corneregel gel opht t / 10 g,['corneregel'],[],['gel'],['opht t / 10 g'],[],CORNEREGEL GEL OPHT T/10G 
+cororange gtte buv fl / 15 ml ( ciron ),[],['15 ml'],[],[],[],CORORANGE GTTE BUV FL/15ML (CIRON)
+corsaire magic fitness bleu l,[],[],[],[],[],CORSAIRE MAGIC FITNESS BLEU  L
+corsaire magic fitness noir l,[],[],[],[],[],CORSAIRE MAGIC FITNESS NOIR L
+corsaire magic fitness noir s,[],[],[],[],[],CORSAIRE MAGIC FITNESS NOIR S
+cortancyl 20 mg cpr / 20,['cortancyl'],['20'],[],[],['20 mg'],CORTANCYL 20MG CPR/20
+corvasal 2 mg blister /3 x 10,['corvasal'],['10'],['blister'],[],['2 mg'],CORVASAL 2MG BLISTER/3X10
+cosopt dorzolamide 20 mg / ml timolol 5 mg / ml collyre f /5 ml,"['dorzolamide', 'cosopt', 'timolol']",[],['collyre f /5 ml'],[],"['5 mg / ml', '20 mg / ml']",COSOPT Dorzolamide 20mg/ml Timolol 5mg/ml  collyre f/5ml
+coton hydro somacou 10 g,"['coton hydro', 'somacou']",[],[],[],['10 g'],COTON HYDRO SOMACOU   10G
+coton hydro somacou 50 g,"['coton hydro', 'somacou']",[],[],[],['50 g'],COTON HYDRO SOMACOU   50G
+coton hydro somacou 100 g,"['coton hydro', 'somacou']",[],[],[],['100 g'],COTON HYDRO SOMACOU  100G
+coton hydro somacou 200 g,"['coton hydro', 'somacou']",[],[],[],['200 g'],COTON HYDRO SOMACOU  200G
+coton hydro somacou 500 g,"['coton hydro', 'somacou']",[],[],[],['500 g'],COTON HYDRO SOMACOU  500G
+cotrimoxazole 240 /5 ml sp 100 ml ncpc,['cotrimoxazole'],['100 ml'],[],['sp'],['240 /5 ml'],COTRIMOXAZOLE 240/5ML SP 100ML NCPC
+cotrimoxazole 480 cpr / 10 x 10 ncpc,['cotrimoxazole'],['10'],[],[],['480'],COTRIMOXAZOLE 480 CPR/10X10 NCPC
+cotrimoxazole 480 mg cpr 10 x 10 shifa,['cotrimoxazole'],['10'],['shifa'],[],['480 mg'],COTRIMOXAZOLE 480MG CPR10X10 SHIFA
+couche ad care t l / 10,[],[],[],[],[],COUCHE AD CARE T L/10
+couche ad care t m / 10,[],[],[],[],[],COUCHE AD CARE T M/10
+couche ad dr comfort t l / 10,[],[],[],[],[],COUCHE AD DR COMFORT T L/10
+couche ad dr comfort t m / 10,[],[],[],[],[],COUCHE AD DR COMFORT T M/10
+cough off sans sucre sirop 100 ml,[],['100 ml'],[],[],[],COUGH OFF SANS SUCRE SIROP 100ML
+cough off sirop 100 ml,['sirop'],['100 ml'],[],[],[],COUGH OFF SIROP 100ML
+coveram 10 mg /5 mg cpr / 30,['coveram'],[],[],[],"['10 mg /5 mg', '30']",COVERAM 10MG/5MG CPR/30
+coveram 5 mg /5 mg cpr / 30,['coveram'],[],[],[],"['30', '5 mg /5 mg']",COVERAM 5MG/5MG  CPR/30
+coversyl 5 mg cpr / 30,['coversyl'],['30'],[],[],['5 mg'],COVERSYL 5MG CPR/30
+creme bb hygiene bleue 40 g somalco,['somalco'],['40 g'],[],[],[],CREME BB HYGIENE BLEUE 40G SOMALCO
+creme bb hygiene rose 40 g somalco,['somalco'],['40 g'],[],[],[],CREME BB HYGIENE ROSE 40G SOMALCO
+creme de nuit soamadina bte / savon et cr,[],[],[],[],[],CREME DE NUIT SOAMADINA bte/savon et cr
+cristal enfant cooper suppo / 10,[],[],[],[],[],CRISTAL ENFANT COOPER SUPPO/10
+cromsol cy fl /5 ml,[],['ml'],[],[],[],CROMSOL CY FL/5ML
+d 3 junior denk bte / 100 cp,[],[],[],[],[],D3 JUNIOR DENK BTE/100 CP
+dacryoserum 5 ml unidoses / 20,"['dacryoserum', 'unidoses']","['20', '5 ml']",[],[],[],DACRYOSERUM 5ML UNIDOSES/20
+daflon 500 cpr / 30,['daflon'],['30'],[],[],['500'],DAFLON 500 CPR/30
+dakin stabilise cpf sol 500 ml,['dakin'],['500 ml'],[],[],[],DAKIN STABILISE CPF SOL 500ML
+dalacine clindamycine 300 mg gelules bt / 16,['dalacine clindamycine'],[],['gelules'],[],['300 mg'],DALACINE Clindamycine 300MG GELULES BT/16
+dapaone 10 mg dapagliflozine cpr / 30,"['dapaone', 'dapagliflozine']",['30'],['cpr'],[],['10 mg'],DAPAONE 10MG Dapagliflozine CPR/30
+dapzin 10 dapagliflozine 10 mg cpr pelli b / 30,"['dapzin', 'dapagliflozine']",[],[],[],"['10 mg', '10']",DAPZIN 10 DAPAGLIFLOZINE 10mg CPR PELLI B/30
+dapzin 10 m 10 mg / 500 mg bte / 30,['dapzin'],['30'],[],[],"['10 mg', '10 m', '500 mg']",DAPZIN 10M 10mg/500mg bte/30
+dapzin 10 m plus 10 mg / 1000 mg bte / 30,['dapzin'],['30'],[],[],"['10 mg', '10 m plus', '1000 mg']",DAPZIN 10M PLUS 10mg/1000mg bte/30
+dapzin 5 mg bte / 30,['dapzin'],['30'],[],[],['5 mg'],DAPZIN 5MG BTE/30
+datizole 500 mg cpr /4,['datizole'],[],[],[],['500 mg'],DATIZOLE 500MG CPR/4
+denk air 10 mg cpr pell bte / 28,[],[],[],[],[],DENK AIR 10MG CPR PELL BTE/28
+depakine 200 mg cpr / 40,['depakine'],[],[],[],"['200 mg', '40']",DEPAKINE 200MG CPR/40
+depakine 500 mg cpr / 40,['depakine'],[],[],[],"['40', '500 mg']",DEPAKINE 500MG CPR/40
+depakine chrono 500 mg cpr sec / 30,['depakine chrono'],['30'],[],[],['500 mg'],DEPAKINE CHRONO 500MG CPR SEC/30
+depakine sol buv 40 ml,"['depakine', 'buv']",['40 ml'],[],[],[],DEPAKINE SOL BUV 40ML
+dermosone v betamethasone valerate 2% t / 15 g,['betamethasone valerate'],[],[],[],['2% t / 15 g'],DERMOSONE V Betamethasone valerate 2% t/15g
+deroxat 20 mg cp / 14,['deroxat'],[],[],[],['20 mg'],DEROXAT 20MG CP/14
+desomedine cy / 10 ml,['desomedine cy'],['10 ml'],[],[],[],DESOMEDINE CY/10ML
+dexamethazone 4 mg / ml inj / 10 ncpc,['dexamethazone'],['10'],[],['inj'],['4 mg / ml'],DEXAMETHAZONE 4MG/ML INJ/10 NCPC
+diacol sp 200 ml,['diacol'],[],['sp'],[],['200 ml'],DIACOL SP 200ML
+diamicron 60 mg lm cpr / 30,['diamicron'],['30'],[],[],['60 mg'],DIAMICRON 60MG LM CPR/30
+diamox 250 mg cpr / 24,['diamox'],['24'],[],[],['250 mg'],DIAMOX 250MG CPR/24
+diapride 2 mg cpr /3 x 10,['diapride'],['10'],[],[],['2 mg'],DIAPRIDE 2MG CPR/3X10
+diapride 4 mg cpr /3 x 10,['diapride'],['10'],[],[],['4 mg'],DIAPRIDE 4MG CPR/3X10
+diapride plus 1 mg / 500 mg cpr b / 30,['diapride'],[],[],[],"['1 mg', '500 mg']",DIAPRIDE PLUS 1MG/500MG CPR B/30
+diapride plus 2 mg / 500 mg cpr / 30,['diapride'],['30'],[],[],"['500 mg', '2 mg']",DIAPRIDE PLUS 2MG/500MG CPR/30
+"dicacilline inj 2,4 mui amp b /1",['dicacilline'],"['2,4']","['inj', 'amp', 'mui']",[],[],"DICACILLINE INJ 2,4MUI AMP B/1"
+diclo - denk 100 mg sup / 10,['diclo - denk'],['10'],[],['sup'],['100 mg'],DICLO-DENK 100MG SUP/10
+diclodyne 100 mg sup /5 ( diclofenac ),"['diclodyne', 'diclofenac']",[],[],[],['100 mg'],DICLODYNE 100MG SUP/5 (DICLOFENAC)
+diclofenac 1% gel 30 g shifa,['diclofenac'],[],"['gel', 'shifa']",[],"['30 g', '1%']",DICLOFENAC 1% GEL 30G SHIFA
+diclofenac 50 mg cpr bte / 10 * 10 shifa,['diclofenac'],[],[],[],['50 mg'],DICLOFENAC 50MG CPR BTE/10*10 SHIFA
+diclofenac 50 mg cpr / 10 x 10 ncpc,['diclofenac'],['10'],[],[],['50 mg'],DICLOFENAC 50MG CPR/10X10 NCPC
+diclopamol 500 / 50 mg gel / 10 x 10 ncpc,['diclopamol'],['10'],['gel'],[],['500 / 50 mg'],DICLOPAMOL 500/50MG GEL/10X10 NCPC
+dicynone 500 mg gelu / 20,['dicynone'],['20'],['gelu'],[],['500 mg'],DICYNONE 500MG GELU/20
+dicynone inj 2 ml amp /4,['dicynone'],['2 ml'],"['inj', 'amp']",[],[],DICYNONE INJ 2ML AMP/4
+difenasol cy fl /5 ml,['difenasol'],[],['cy fl /5 ml'],[],[],DIFENASOL CY FL/5ML
+digusil susp fl / 170 ml ( cipla ),['digusil'],['170 ml'],['susp'],[],[],DIGUSIL SUSP FL/170ML (CIPLA)
+diprosalic pom 30 g,['diprosalic'],[],[],['pom'],['30 g'],DIPROSALIC POM 30G
+diprosone pom 30 g,['diprosone'],[],[],['pom'],['30 g'],DIPROSONE POM 30G
+dissolvant vitamine 50 ml diana,['dissolvant vitamine'],['50 ml'],['diana'],[],[],DISSOLVANT VITAMINE 50ML DIANA
+distem ( paracetamol 300 mg + methocarbamol 380 mg ) bte / 50,"['paracetamol', 'methocarbamol']",[],[],[],"['50', '380 mg', '300 mg']",DISTEM (paracetamol 300mg + methocarbamol 380mg) BTE/50
+dolimex 1000 mg comp eff bte /8,['dolimex'],[],['comp'],[],['1000 mg'],DOLIMEX 1000MG COMP EFF BTE/8
+dolimex 500 mg pdre sach / 12,['dolimex'],[],[],[],['500 mg'],DOLIMEX 500MG PDRE SACH/12
+doliprane 100 mg nn sup / 10,['doliprane'],[],[],[],['100 mg'],DOLIPRANE 100MG NN SUP/10
+doliprane 150 mg pdre sach / 12,['doliprane'],[],[],[],['150 mg'],DOLIPRANE 150MG PDRE SACH/12
+doliprane 1 g cpr eff /8,['doliprane'],[],[],[],['1 g'],DOLIPRANE 1G CPR EFF/8
+doliprane 1 g cpr sec /8,['doliprane'],[],[],[],['1 g'],DOLIPRANE 1G CPR SEC/8
+doliprane 200 mg pdre sach / 12,['doliprane'],[],[],[],['200 mg'],DOLIPRANE 200MG PDRE SACH/12
+doliprane 300 mg pdre sach / 12,['doliprane'],[],[],[],['300 mg'],DOLIPRANE 300MG PDRE SACH/12
+doliprane 300 mg sup / 10,['doliprane'],['10'],[],['sup'],['300 mg'],DOLIPRANE 300MG SUP/10
+doliprane 500 mg cpr eff / 16,['doliprane'],['16'],[],[],['500 mg'],DOLIPRANE 500MG CPR EFF/16
+doliprane 500 mg cpr sec / 16,['doliprane'],[],[],[],['500 mg'],DOLIPRANE 500MG CPR SEC/16
+doliprane 500 mg pdre sach / 12,['doliprane'],[],[],[],['500 mg'],DOLIPRANE 500MG PDRE SACH/12
+doliprane vit c 500 mg cp eff b / 16,"['vit c', 'doliprane']",[],[],[],['500 mg'],DOLIPRANE VIT C 500MG CP EFF B/16 
+dolowin plus cpr / 30,['dolowin'],['30'],[],[],[],DOLOWIN PLUS CPR/30
+dolowin sr 200 mg cpr / 30,['dolowin sr'],['30'],[],[],['200 mg'],DOLOWIN SR 200MG CPR/30
+doxy 200 mg cpr /8,['doxy'],[],[],[],['200 mg'],DOXY 200MG CPR/8
+doxycycline 100 mg cpr / 10 x 10 deska,['doxycycline'],['10'],[],[],['100 mg'],DOXYCYCLINE 100MG CPR/10X10 DESKA
+duphalac sach / 20,[],[],[],[],[],DUPHALAC SACH/20
+duphalac sol buv 200 ml,['duphalac'],['200 ml'],[],[],[],DUPHALAC SOL BUV 200ML
+duphaston 10 mg boite / 20,['duphaston'],['20'],['boite'],[],['10 mg'],DUPHASTON 10MG BOITE/20
+duphaston 10 mg cpr pel / 10,['duphaston'],['10'],[],['pel'],['10 mg'],DUPHASTON 10MG CPR PEL/10
+duspatalin 200 mg gelu / 30,['duspatalin'],['30'],['gelu'],[],['200 mg'],DUSPATALIN 200MG GELU/30
+dygli 100 mg sitagliptine bte / 30,"['dygli', 'sitagliptine']",['30'],[],[],['100 mg'],DYGLI 100MG Sitagliptine bte/30
+dygli 50 mg sitagliptine cpr bte / 30,"['dygli', 'sitagliptine']",['30'],[],[],['50 mg'],DYGLI 50MG Sitagliptine CPR BTE/30
+dynamogen amp buv / 20,['dynamogen'],['20'],['amp'],['buv'],[],DYNAMOGEN AMP BUV/20
+dynapar 4% qps spray 30 ml,['dynapar'],['30 ml'],['spray'],[],['4%'],DYNAPAR 4% QPS SPRAY 30ML
+eau de cologne bb 50 ml somalco,[],['50 ml'],[],[],[],EAU DE COLOGNE BB  50ML SOMALCO
+eau de rose 125 ml somalco,['somalco'],['125 ml'],[],[],[],EAU DE ROSE 125ML SOMALCO
+eau distillee pour inj 10 ml super amp plast / 50 otsuka,[],['10 ml'],[],[],[],Eau Distillee pour inj 10ml super amp plast/50 Otsuka
+eau oxyg 10 vol 125 ml farmad,[],['125 ml'],[],[],[],EAU OXYG 10VOL 125ML FARMAD
+eau oxyg 20 vol 125 ml farmad,[],['125 ml'],[],[],['20'],EAU OXYG 20VOL 125ML FARMAD
+efferalgan 1 g cpr eff /8,['efferalgan'],[],['cpr'],[],['1 g'],EFFERALGAN 1G CPR EFF/8
+efferalgan 1 g sec cpr /8,['efferalgan'],[],['sec'],[],['1 g'],EFFERALGAN 1G SEC CPR/8
+efferalgan 500 mg cpr eff / 16,['efferalgan'],['16'],[],[],['500 mg'],EFFERALGAN 500MG CPR EFF/16
+efferalgan 500 mg gelu / 16,['efferalgan'],['16'],['gelu'],[],['500 mg'],EFFERALGAN 500MG GELU /16
+efferalgan codeine cpr eff / 16,['codeine'],[],[],[],[],EFFERALGAN CODEINE CPR EFF/16
+efferalgan pedia 3% sol buv fl / 90 ml avec pipette,['efferalgan'],['90 ml'],['sol'],[],['3%'],EFFERALGAN PEDIA 3% SOL BUV FL/90ML AVEC PIPETTE
+efferalgan vit c 500 / 200 cpr eff / 16,"['vit c', 'efferalgan']",[],[],[],['500 / 200'],EFFERALGAN VIT C 500/200 CPR EFF/16
+electrolyte denk sachet / 10,[],[],[],[],[],ELECTROLYTE DENK SACHET/10
+eludrilpro solution 200 ml,['eludrilpro'],['200 ml'],['solution'],[],[],ELUDRILPRO SOLUTION 200ML
+ena - denk 10 mg cpr /3 x 10,['ena - denk'],['10'],[],[],['10 mg'],ENA-DENK 10MG CPR/3X10
+ena - denk 20 mg cpr /3 x 10,['ena - denk'],['10'],[],[],['20 mg'],ENA-DENK 20MG CPR/3X10
+energie plus sp 100 ml,[],['100 ml'],[],[],[],ENERGIE PLUS SP 100ML
+enterogermina susp buv 5 ml fl / 10,[],['5 ml'],[],[],[],ENTEROGERMINA SUSP BUV 5ML FL/10
+erostin 20 mg cpr / 10 ( ebastine ),['erostin'],[],[],[],['20 mg'],EROSTIN 20MG CPR/10 (EBASTINE)
+erythromycine 125 mg pps ( ciron ),['erythromycine'],[],[],[],['125 mg'],ERYTHROMYCINE 125MG PPS (Ciron)
+erythromycine 125 mg /5 ml susp buv 100 ml shifa,['erythromycine'],['100 ml'],['susp'],[],['125 mg /5 ml'],ERYTHROMYCINE 125MG/5ML SUSP BUV 100ML SHIFA
+erythromycine 250 mg pps ( ciron ),['erythromycine'],[],[],[],['250 mg'],ERYTHROMYCINE 250MG PPS (Ciron)
+erythromycine 500 mg cpr 10 x 10 shifa,['erythromycine'],['10'],['shifa'],[],['500 mg'],ERYTHROMYCINE 500MG CPR 10X10 SHIFA
+es - ulcizone 20 mg cpr b / 14,['es - ulcizone'],[],[],[],['20 mg'],ES-ULCIZONE 20MG CPR B/14
+es - ulcizone 40 mg cpr b / 14,['es - ulcizone'],[],[],[],['40 mg'],ES-ULCIZONE 40MG CPR B/14 
+esidrex 25 mg cpr / 30,['esidrex'],['30'],[],[],['25 mg'],ESIDREX 25MG CPR/30
+esofag 20 mg cpr / 30 ( esomeprazole ),"['esofag', 'esomeprazole']",['30'],[],[],['20 mg'],ESOFAG 20MG CPR/30 (ESOMEPRAZOLE)
+esofag 40 mg cpr / 30 ( esomeprazole ),"['esofag', 'esomeprazole']",['30'],[],[],['40 mg'],ESOFAG 40MG CPR/30 (ESOMEPRAZOLE)
+esofag kit bte /7 kit,[],[],[],[],[],ESOFAG KIT bte/7 Kit
+esomac mups 40 cpr / 2 x 7,[],[],[],[],[],ESOMAC MUPS 40 CPR/ 2X7
+eugenol sol fl / 100 ml farmad,['eugenol'],['100 ml'],['sol'],[],[],EUGENOL SOL FL/100ML FARMAD
+euphytose cpr enrobe b / 120,[],[],[],[],[],EUPHYTOSE CPR ENROBE B/120
+exacyl 1 g / 10 ml amp buv /5,['exacyl'],[],['amp'],[],['1 g / 10 ml'],EXACYL 1G/10ML AMP BUV/5
+exforge 5/ 80 mg cpr / 28,[],['28'],[],[],"['5/', '80 mg']",EXFORGE 5/80MG CPR/28
+exforge hct 10 / 160 / 12.5 mg cpr / 28,[],[],[],[],[],EXFORGE HCT 10/160/12.5MG CPR/28
+exomuc 200 mg ssuc gran sach / 30,['exomuc'],['30'],"['gran sach', 'ssuc']",[],['200 mg'],EXOMUC 200MG SSUC GRAN SACH/30
+expectoral ad sp 100 ml ncpc,[],['100 ml'],[],[],[],EXPECTORAL AD SP 100ML NCPC
+expectoral enf sp 100 ml ncpc,[],['100 ml'],[],[],[],EXPECTORAL ENF SP 100ML NCPC
+exxib 200 mg celecoxib cpr bte / 10,"['celecoxib', 'exxib']",[],[],[],['200 mg'],EXXIB 200MG Celecoxib  CPR BTE/10
+fanafana solution dentaire 5 ml,['fanafana'],['5 ml'],['solution'],[],[],FANAFANA SOLUTION DENTAIRE 5ML
+fanjatony infusettes 5 g bte /7 inp,[],[],[],[],[],FANJATONY INFUSETTES 5G BTE/7  INP
+farmagel sol 80 % formule oms spray 30 ml,['farmagel'],['30 ml'],"['formule', 'spray', 'sol']",[],['80 %'],FARMAGEL  SOL 80% FORMULE OMS SPRAY 30ML
+farmagel fl / 300 ml,['farmagel'],['300 ml'],[],[],[],FARMAGEL FL/300ML
+farmagel formule oms fl /1 litre,[],['litre'],[],[],[],FARMAGEL FORMULE OMS FL/1LITRE
+farmagel formule oms fl / 200 ml,['farmagel'],['200 ml'],['formule'],[],[],FARMAGEL FORMULE OMS FL/200ML
+farmagel pompe doseuse bec dore fl / 30 ml,['farmagel'],['30 ml'],[],[],[],FARMAGEL POMPE DOSEUSE BEC DORE FL/30ML
+farmagel sol 80 % formule oms spray 120 ml,['farmagel'],['120 ml'],"['formule', 'spray', 'sol']",[],['80 %'],FARMAGEL SOL 80% FORMULE OMS SPRAY 120ML
+febrilex plus cpr /4,['febrilex'],[],[],[],[],FEBRILEX PLUS CPR/4
+febrilex + sp 150 ml,['febrilex + sp'],['150 ml'],[],[],[],FEBRILEX+ SP 150ML
+fedate gelules bte / 30,['fedate'],['30'],['gelules'],[],[],FEDATE GELULES BTE/30
+fedate sp 200 ml,[],['200 ml'],[],[],[],FEDATE SP 200ML
+fercefol sp 150 ml,['fercefol'],['150 ml'],['sp'],[],[],FERCEFOL SP 150ML
+ferro denk 50 mg cpr /5 x 10,['ferro denk'],['10'],[],[],['50 mg'],FERRO DENK 50MG CPR/5X10
+ferroglobine sp fl 125 ml imra,"['imra', 'ferroglobine']",['125 ml'],[],['sp'],[],FERROGLOBINE SP FL 125ML IMRA
+ferrostrane sp 125 ml,['ferrostrane'],['125 ml'],['sp'],[],[],FERROSTRANE SP 125ML
+fertilo forte denk b / 30 sachets,['fertilo forte'],[],['sachets'],[],[],FERTILO FORTE DENK B/30 SACHETS
+fertilo lady denk caps bt / 60,[],[],[],[],[],FERTILO LADY DENK CAPS BT/60
+fervex ad gran sach /8,['fervex ad gran sach'],[],[],[],[],FERVEX AD GRAN SACH/8
+fervex ad sans sucre sach /8,['fervex'],[],[],[],[],FERVEX AD SANS SUCRE SACH/8
+fervex enf framboise s / sucre gran sach /8,['fervex enf framboise s / sucre'],[],[],['gran sach'],[],FERVEX ENF FRAMBOISE S/SUCRE GRAN SACH/8
+fervex framboise ad sach /8,['fervex'],[],[],[],[],FERVEX FRAMBOISE AD SACH/8
+fixim 100 mg /5 ml susp fl / 60 ml,['fixim'],['60 ml'],['susp fl'],[],['100 mg /5 ml'],FIXIM 100MG/5ML SUSP FL/60ML
+fixim 200 mg cpr / 10,['fixim'],['10'],[],[],['200 mg'],FIXIM 200MG CPR/10
+flacon plast 30 ml p / 25,[],['30 ml'],[],[],[],FLACON PLAST  30ML P/25
+flagyl 500 mg cpr / 14,['flagyl'],['14'],[],[],['500 mg'],FLAGYL 500MG CPR/14
+flagyl 500 mg ovule / 10,['flagyl'],['10'],[],['ovule'],['500 mg'],FLAGYL 500MG OVULE/10
+flamogrel 75 mg bte / 30,['flamogrel'],['30'],[],[],['75 mg'],FLAMOGREL 75mg BTE/30
+fleming 1000 mg / 200 mg inj amp /5,['fleming'],[],[],[],"['1000 mg', '200 mg']",FLEMING 1000MG/200MG INJ AMP/5
+fleming 1 g / 125 mg cpr / 16,['fleming'],['16'],[],[],"['1 g', '125 mg']",FLEMING 1G/125MG CPR/16
+fleming 250 mg + 31.25 susp 60 ml,['fleming'],['60 ml'],['susp'],[],"['250 mg', '31.25']",FLEMING 250MG+31.25 SUSP 60ML
+flexdol ( methocarbamol + ibu ) cpr / 10,['flexdol'],[],[],[],[],FLEXDOL (methocarbamol+ibu) CPR/10
+flixonase spray nasal 120 doses,['flixonase'],['120'],['spray'],['nasal'],[],FLIXONASE SPRAY NASAL 120DOSES
+flixotide 50 mcg susp inh aer 120 doses,['flixotide'],['120'],['susp'],['inh'],['50 mcg'],FLIXOTIDE 50MCG SUSP INH AER 120 DOSES
+flotac 75 mg caps /2 x 10,['flotac'],['10'],['caps'],[],['75 mg'],FLOTAC 75MG CAPS/2X10
+floxsol cy /5 ml,['floxsol cy /5 ml'],[],[],[],[],FLOXSOL CY/5ML
+fluimucil 200 mg gran ad / enf s / 30,['fluimucil'],[],['gran'],[],['200 mg'],FLUIMUCIL 200MG GRAN AD/ENF S/30
+fluoxine 500 mg cpr / 10,['fluoxine'],['10'],[],[],['500 mg'],FLUOXINE 500MG CPR/10
+foracort 200 susp inhal boite / 120 doses cipla,"['cipla', 'foracort']",['120'],"['susp', 'inhal']",[],['200'],FORACORT 200  susp inhal BOITE/120 doses CIPLA
+foracort 400 susp inhal boite / 120 doses cipla,"['cipla', 'foracort']",['120'],"['susp', 'inhal']",[],['400'],FORACORT 400 susp inhal BOITE/120 doses CIPLA
+foradil 12 mcg inha + gelu / 60,['foradil'],[],['gelu'],['inha'],"['12 mcg', '60']",FORADIL 12MCG INHA+GELU/60
+forlax 10 g sach / 20,[],['20'],[],[],['10 g'],FORLAX 10G SACH/20
+frakidex cy /5 ml,['frakidex'],[],['cy /5 ml'],[],[],FRAKIDEX CY/5ML
+fungizone enf - nn susp buv 40 ml,['fungizone'],['40 ml'],['susp'],[],[],FUNGIZONE ENF-NN SUSP BUV 40ML
+furosemide 20 mg /2 ml inj fl / 10 ncpc,['furosemide'],[],['inj'],[],['20 mg /2 ml'],FUROSEMIDE 20MG/2ML INJ FL/10 NCPC
+furosemide 40 mg cp / 10 * 10 deska,['furosemide'],[],[],[],['40 mg'],FUROSEMIDE 40MG CP/10*10 DESKA
+furosemide 40 mg cpr / 10 x 10 ncpc,['furosemide'],['10'],[],[],['40 mg'],FUROSEMIDE 40MG CPR/10X10 NCPC
+fusin acide fusidique 2% cr lincoln t / 15 g,['fusin acide'],[],[],[],['2% cr lincoln t / 15 g'],FUSIN Acide Fusidique 2% cr Lincoln T/15G
+gamalate b 6 drag / 20,['gamalate b 6 drag'],[],[],[],['20'],GAMALATE B6 DRAG/20
+gamalate solution 80 ml,['gamalate'],['80 ml'],['solution'],[],[],GAMALATE SOLUTION 80ML
+gants examen latex poudres taille m b / 100,[],[],[],[],[],GANTS EXAMEN LATEX POUDRES TAILLE M B/100
+gaviscon nn susp buv 150 ml,['gaviscon'],['150 ml'],['susp'],[],[],GAVISCON NN SUSP BUV 150ML
+gentamicine 0.3 % cy fl /5 ml ( deska ph ),['gentamicine'],[],['cy fl /5 ml'],[],['0.3 %'],GENTAMICINE 0.3% CY FL/5ML (DESKA PH)
+gentamycine 80 mg amp / 10 ncpc,['gentamycine'],[],[],[],['80 mg'],GENTAMYCINE 80MG AMP/10 NCPC
+gentasol cy fl /5 ml,['gentasol cy fl /5 ml'],[],[],[],[],GENTASOL CY FL/5ML
+gestarelle g caps / 30,['gestarelle g caps'],['30'],[],[],[],GESTARELLE G CAPS/30
+ginkor fort gelu / 30,[],['30'],[],[],[],GINKOR FORT GELU/30
+glinil 5 mg cpr / 10 x 10,['glinil'],['10'],[],[],['5 mg'],GLINIL 5MG CPR/10X10
+glow act cr pot / 30 g,[],[],[],[],[],GLOW ACT CR POT/30G
+glucophage 1000 mg cpr / 30,['glucophage'],['30'],[],[],['1000 mg'],GLUCOPHAGE 1000MG CPR/30
+glucophage 500 mg cpr / 30,['glucophage'],['30'],[],[],['500 mg'],GLUCOPHAGE 500MG CPR/30
+glucophage 850 mg cpr pell bte / 30,['glucophage'],['30'],[],[],['850 mg'],GLUCOPHAGE 850MG CPR PELL BTE/30
+glycinorm - mr 30 mg cpr / 30 ( gliclazid,"['glycinorm - mr', 'gliclazid']",[],[],[],"['30 mg', '30']",GLYCINORM-MR 30MG CPR/30 (Gliclazid
+gramocef 100 mg fl / 100 ml,['gramocef'],['100 ml'],[],[],['100 mg'],GRAMOCEF 100MG FL/100ML
+gramocef o 50 mg /5 ml sp fl / 100 ml,['gramocef o'],['100 ml'],[],['sp fl'],['50 mg /5 ml'],GRAMOCEF O  50MG/5ML SP FL/100ML
+gramocef o 200 mg gelu / 10,['gramocef'],['10'],['gelu'],[],['200 mg'],GRAMOCEF O 200MG GELU/10
+gramocef o 400 mg gelu / 10,['gramocef'],['10'],['gelu'],[],['400 mg'],GRAMOCEF O 400MG GELU/10
+grt cpr /4,[],[],[],[],[],GRT CPR/4
+gynanfort ovule b / 10,['gynanfort'],[],[],['ovule'],[],GYNANFORT OVULE B/10
+gynofast cpr vag /6+ appl,[],[],[],[],[],GYNOFAST CPR VAG/6+APPL
+gynospan cpr / 30,[],[],[],[],[],GYNOSPAN CPR/30
+hafatra ( ranomena ) 30 cc,['hafatra'],['30 cc'],[],[],[],HAFATRA (RANOMENA) 30CC
+hafatra savon 46 g,['hafatra savon'],[],[],[],['46 g'],HAFATRA SAVON 46G
+haldol 5 mg cpr / 30,['haldol'],['30'],[],[],['5 mg'],HALDOL 5MG CPR/30
+helmintox susp 15 ml,['helmintox'],['15 ml'],['susp'],[],[],HELMINTOX SUSP 15ML
+hepafyt gelu / 10,['hepafyt'],[],[],['gelu'],['10'],HEPAFYT GELU/10
+herbocough sirop / 100 ml psa international,"['psa', 'sirop']",['100 ml'],[],[],[],HERBOCOUGH SIROP/100ML PSA INTERNATIONAL
+herbokof sp 100 ml,['herbokof'],['100 ml'],['sp'],[],[],HERBOKOF SP 100ML
+herperax 200 mg cpr / 30,['herperax'],['30'],[],[],['200 mg'],HERPERAX 200MG  CPR/30
+herperax 800 mg cpr / 20,['herperax'],['20'],[],[],['800 mg'],HERPERAX 800MG CPR/20
+hipres 50 mg cpr / 14 * 10 cipla,['hipres'],[],[],[],['50 mg'],HIPRES 50MG CPR/14*10 CIPLA
+holdamide holden loperamide 2 mg gelules bte / 10 * 10,"['holdamide', 'loperamide']",[],['gelules'],[],['2 mg'],HOLDAMIDE HOLDEN Loperamide 2MG GELULES BTE/10*10
+homeopharma eau elixir bain de bouche 150 ml,[],['150 ml'],[],[],[],HOMEOPHARMA EAU ELIXIR BAIN DE BOUCHE 150ML
+hot cool gel dermique 30 g,[],[],[],[],['30 g'],HOT COOL GEL DERMIQUE 30G
+huile de paraffine fl / 125 ml farmad,[],['125 ml'],[],[],[],HUILE DE PARAFFINE FL/125ML FARMAD
+huile d _ amande douce 50 ml diana,['diana'],['50 ml'],[],[],[],HUILE D_AMANDE DOUCE 50ML DIANA
+huile essentielle girofle 10 ml,[],['10 ml'],[],[],[],HUILE ESSENTIELLE GIROFLE 10ML
+huile essentielle ravintsara 10 ml,['ravintsara'],['10 ml'],[],[],[],HUILE ESSENTIELLE RAVINTSARA 10ML
+humog 75 ui im fl /1,[],[],[],[],['75'],HUMOG   75UI IM FL/1
+hydrea 500 mg gelu / 20,['hydrea'],['20'],['gelu'],[],['500 mg'],HYDREA 500MG GELU/20
+hydrocortisone roussel 10 mg cpr bte / 25,['hydrocortisone roussel'],['25'],[],[],['10 mg'],HYDROCORTISONE ROUSSEL 10MG CPR BTE/25
+hydrosol polyvitamine 20 ml,['polyvitamine'],['20 ml'],['hydrosol'],[],[],HYDROSOL POLYVITAMINE 20ML
+hypafix sparadrap 10 mx 10 cm,['hypafix'],[],[],[],[],HYPAFIX SPARADRAP 10Mx10CM
+ibumol ( 400 mg + 325 mg ) cpr / 10,['ibumol'],[],[],[],"['400 mg', '325 mg']",IBUMOL (400MG+325MG) CPR/10
+ibumol ( 400 mg + 325 mg ) cpr / 30,['ibumol'],['30'],[],[],"['400 mg', '325 mg']",IBUMOL (400MG+325MG) CPR/30
+ibumol sp 60 ml,['ibumol'],['60 ml'],[],['sp'],[],IBUMOL SP 60ML
+ibupamol gel / 10 x 10 ncpc,['ibupamol'],['10'],['gel'],[],[],IBUPAMOL GEL/10X10 NCPC
+ibuprofene 100 mg /5 ml sb / 100 ml ( ciron ),['ibuprofene'],['100 ml'],['sb'],[],['100 mg /5 ml'],IBUPROFENE 100MG/5ML SB/100ML (CIRON)
+ibuprofene 200 mg drg / 10 x 10 ncpc,['ibuprofene'],['10'],[],[],['200 mg'],IBUPROFENE 200MG DRG/10X10 NCPC
+ibuprofene 400 mg 10 * 10 shifa,['ibuprofene'],[],[],[],['400 mg'],IBUPROFENE 400MG 10*10 SHIFA 
+ibuprofene 400 mg drg / 10 x 10 ncpc,['ibuprofene'],['10'],[],[],['400 mg'],IBUPROFENE 400MG DRG/10X10 NCPC
+ice - pack mm,[],[],[],[],[],ICE-PACK MM
+ideos cpr / 15 x 2,[],[],[],[],[],IDEOS CPR/15X2
+immun active denk sachet - dose / 20,[],['20'],[],[],[],IMMUN ACTIVE DENK SACHET-DOSE/20
+immun active + d 3 denk pdre sach b / 20,[],[],[],[],[],IMMUN ACTIVE+D3 DENK PDRE SACH B/20
+immunite fort nutrigee cpr / 30,[],[],[],[],[],IMMUNITE  FORT NUTRIGEE CPR/30
+imodium gelu / 20,['imodium'],[],[],['gelu'],['20'],IMODIUM GELU/20
+inditor - sr 1.5 mg cpr / 30 ( indapamide,"['indapamide', 'inditor - sr']",[],[],[],['1.5 mg'],INDITOR-SR 1.5mg CPR/30 (Indapamide
+indocollyre 0.1 % cy /5 ml,['indocollyre'],[],['cy /5 ml'],[],['0.1 %'],INDOCOLLYRE 0.1% CY/5ML
+inexium 40 mg cpr / 14,['inexium'],['14'],[],[],['40 mg'],INEXIUM 40MG CPR/14
+instaclop 75 mg cpr / 30,['instaclop'],['30'],[],[],['75 mg'],INSTACLOP 75MG CPR/30
+insuline actrapid hm 100 ui fl / 10 ml,['insuline actrapid'],['10 ml'],['ui'],[],['100'],INSULINE ACTRAPID HM 100UI FL/10ML 
+insuline novorapid flexpen 100 ui 3 ml stylo /5,"['flexpen', 'novorapid', 'insuline']",['3 ml'],[],[],['100'],INSULINE NOVORAPID FLEXPEN 100UI 3ML STYLO/5
+ipozole 20 mg omeprazole gelules bte / 30,"['omeprazole', 'ipozole']",['30'],['gelules'],[],['20 mg'],IPOZOLE 20mg Omeprazole gelules BTE/30
+itacare itraconazole 100 mg gelules bte / 10,"['itacare', 'itraconazole']",['10'],['gelules'],[],['100 mg'],ITACARE Itraconazole 100MG  GELULES BTE/10
+kaleorid lp 600 mg cpr / 30,['kaleorid lp'],['30'],[],[],['600 mg'],KALEORID LP 600MG CPR/30
+kamagra 50 mg cpr /4,['kamagra'],[],[],[],['50 mg'],KAMAGRA  50MG CPR/4
+kamagra 100 mg cpr /4,['kamagra'],[],[],[],['100 mg'],KAMAGRA 100MG CPR/4
+kardegic 300 mg sachet / 30,['kardegic'],['30'],['sachet'],[],['300 mg'],KARDEGIC 300MG sachet/30
+ketoderm 2% creme 15 g,['ketoderm'],[],[],[],"['2%', '15 g']",KETODERM 2% CREME 15G
+kidjoy gripe water sol buv fl / 120 ml,[],['120 ml'],[],[],[],KIDJOY GRIPE WATER SOL BUV FL/120ML
+kofcare phyto m & s care sirop fl / 100 ml,['kofcare'],['100 ml'],['sirop'],[],[],KOFCARE PHYTO M&S CARE SIROP fl/100ml
+kofex sp fl / 100 ml ( ciron ),['kofex'],[],[],['sp'],['100 ml'],KOFEX  SP FL/100ML (CIRON)
+kook expectorant ad sp 100 ml,[],['100 ml'],[],[],[],KOOK EXPECTORANT AD SP 100ML
+kook expectorant enf 100 ml,[],['100 ml'],[],[],[],KOOK EXPECTORANT ENF 100ML
+kook toux sec sp 100 ml,[],['100 ml'],[],[],[],KOOK TOUX SEC SP 100ML
+lacrinorm gel opht / 10 g,['lacrinorm'],[],['gel'],['opht'],['10 g'],LACRINORM GEL OPHT/10G
+lactonatal dha denk b / 12 x 5,[],[],[],[],[],LACTONATAL DHA DENK B/12X5
+laroxyl 25 mg cpr / 60,['laroxyl'],[],[],[],"['60', '25 mg']",LAROXYL 25MG CPR/60
+laroxyl s . b fl / 20 ml,['laroxyl'],['20 ml'],[],[],[],LAROXYL S.B FL/20ML
+lasilix 40 mg cpr / 30,['lasilix'],['30'],[],[],['40 mg'],LASILIX 40MG CPR/30
+lasilix special 500 mg cpr / 30,['lasilix'],['30'],[],[],['500 mg'],LASILIX SPECIAL 500MG CPR/30
+lercan 10 mg lercanidipine cpr sec / 30,"['lercan', 'lercanidipine']",[],[],[],['10 mg'],LERCAN 10MG LERCANIDIPINE CPR SEC/30
+levobact 500 mg cpr / 10,['levobact'],['10'],[],[],['500 mg'],LEVOBACT 500MG CPR/10
+levobact 750 mg cpr / 10,['levobact'],['10'],[],[],['750 mg'],LEVOBACT 750MG CPR/10
+levomac 500 mg levofloxacine cpr b /5 macleods,"['levofloxacine', 'levomac']",[],[],[],['500 mg'],LEVOMAC 500mg Levofloxacine CPR B/5 MACLEODS
+levothyrox 125 mcg cpr / 30,['levothyrox'],['30'],[],[],['125 mcg'],LEVOTHYROX 125MCG CPR/30
+lidocaine 2% inj fl / 30 ml shifa,['lidocaine'],['30 ml'],['inj fl'],[],['2%'],LIDOCAINE 2% INJ FL/30ML SHIFA
+lincomycine 600 mg /2 ml inj bte / 10 deska,['lincomycine'],['10'],['inj'],[],['600 mg /2 ml'],LINCOMYCINE 600mg/2ml INJ BTE/10 DESKA
+lipanthyl 200 mg micronis gelu / 30,['lipanthyl'],['30'],['micronis'],['gelu'],['200 mg'],LIPANTHYL 200MG MICRONIS GELU/30
+lipinorm 20 mg atorvastatine cpr pell bte / 28,"['lipinorm', 'atorvastatine']",['28'],[],[],['20 mg'],LIPINORM 20MG ATORVASTATINE CPR PELL BTE / 28
+liposic gel ophta t / 10 g,['liposic'],[],['gel'],['ophta'],['10 g'],LIPOSIC GEL OPHTA T/10G
+locoid 0.1 % creme t / 30 g,['locoid'],[],[],[],"['30 g', '0.1 %']",LOCOID 0.1% CREME T/30G
+lomexin 2% creme 15 g,['lomexin'],[],[],[],"['2%', '15 g']",LOMEXIN 2% CREME 15G
+loperamix 2 mg gelules b / 20,['loperamix'],[],['gelules'],[],['2 mg'],LOPERAMIX 2MG GELULES B/20 
+lopressor 100 mg cpr / 30,['lopressor'],['30'],[],[],['100 mg'],LOPRESSOR 100MG CPR/30
+loratin loratadine 10 mg cpr / 10 * 10 cipla,"['loratadine', 'loratin']",[],[],[],['10 mg'],LORATIN LORATADINE 10MG CPR /10*10 CIPLA 
+lorinol 10 mg ac cpr / 30,['lorinol'],[],[],[],['10 mg'],LORINOL 10MG AC CPR/30
+losa h cpr bte / 30,['losa'],['30'],[],[],[],LOSA H CPR BTE/30
+losa - 50 mg cpr /3 x 10,['losa'],['10'],[],[],['50 mg'],LOSA-50MG CPR/3X10
+losar denk 100 mg cpr / 28,['losar denk'],['28'],[],[],['100 mg'],LOSAR DENK 100MG CPR/28
+"lotemax 0,5 % susp opht fl /5 ml",['lotemax'],[],['susp'],['opht fl /5 ml'],"['0,5 %']","LOTEMAX 0,5% susp opht FL/5ML"
+lovenox 40 mg inj 0.4 ml ser /2,['lovenox'],['0.4 ml'],"['inj', 'ser']",[],['40 mg'],LOVENOX 40MG INJ 0.4ML SER/2
+loxen 10 mg inj 10 ml amp /5,['loxen'],['10 ml'],['inj'],[],['10 mg'],LOXEN 10MG INJ 10ML AMP/5
+loxen 20 mg cpr / 30,['loxen'],['30'],[],[],['20 mg'],LOXEN 20MG CPR/30
+"lubrex collyre 0,5 % microlabs",['lubrex collyre'],['microlabs'],[],[],"['0,5 %']","LUBREX COLLYRE 0,5% Microlabs"
+lutenyl cpr / 10,['lutenyl'],[],[],[],['10'],LUTENYL CPR/10
+lysanxia gtte 20 ml,['lysanxia gtte'],['20 ml'],[],[],[],LYSANXIA GTTE 20ML
+m - amlodipine 10 mg cpr / 30,['m - amlodipine'],['30'],[],[],['10 mg'],M-AMLODIPINE 10MG CPR/30
+m - amoxiclav 400 mg / 57 mg /5 ml pps fl / 70 ml,['m - amoxiclav'],['70 ml'],['pps'],[],['400 mg / 57 mg /5 ml'],M-AMOXICLAV 400MG/57MG /5ML PPS FL/70ML
+m - antacid cpr / 10 x 10,[],[],[],[],[],M-ANTACID  CPR/10X10
+m - artefix 80 / 480 bte /6,['m - artefix'],[],[],[],['80 / 480'],M-ARTEFIX 80/480 BTE/6
+m - atorvastatine 20 mg cpr bte / 30,['m - atorvastatine'],['30'],[],[],['20 mg'],M-ATORVASTATINE 20MG CPR BTE/30
+m - betamethasone 0.1 % creme 15 g,['m - betamethasone'],[],[],[],"['15 g', '0.1 %']",M-BETAMETHASONE 0.1% CREME 15G
+m - calcium fort 500 mg cpr / 10 x 10,['m - calcium fort'],['10'],[],[],['500 mg'],M-CALCIUM FORT 500MG CPR/ 10X10
+m - captopril plus 25 mg cpr / 30,['m - captopril'],['30'],[],[],['25 mg'],M-CAPTOPRIL PLUS 25MG CPR/30
+m - cefixime 100 mg /5 ml pdre susp buv fl / 60 ml,['m - cefixime'],['60 ml'],[],[],['100 mg /5 ml'],M-CEFIXIME 100MG/5ML PDRE SUSP BUV FL/60ML
+m - cefixime 200 mg gelu / 14,['m - cefixime'],['14'],['gelu'],[],['200 mg'],M-CEFIXIME 200MG GELU/14
+m - cetirizine 10 mg cpr / 20,['m - cetirizine'],['20'],[],[],['10 mg'],M-CETIRIZINE 10MG CPR/20
+m - diclofenac gel dermique 30 g,['m - diclofenac'],[],['gel'],['dermique'],['30 g'],M-DICLOFENAC GEL DERMIQUE 30G
+m - domperidone 60 ml,['m - domperidone'],[],[],[],['60 ml'],M-DOMPERIDONE 60ML
+m - enalapril 10 mg cpr / 30,['m - enalapril'],['30'],[],[],['10 mg'],M-ENALAPRIL 10MG CPR/30
+m - ginkgo 40 mg cpr / 30,['m - ginkgo'],['30'],[],[],['40 mg'],M-GINKGO 40MG CPR/30
+m - gynotab cpr gyn / 12 + applic,[],[],[],[],[],M-GYNOTAB CPR GYN/12 + APPLIC
+m - ketotifene 1 mg /5 ml sp 60 ml,['m - ketotifene'],['60 ml'],[],['sp'],['1 mg /5 ml'],M-KETOTIFENE 1MG/5ML SP 60ML
+m - loratadine 10 mg cpr / 30,['m - loratadine'],['30'],[],[],['10 mg'],M-LORATADINE 10MG CPR/30
+m - losartan 50 mg cpr / 30,['m - losartan'],['30'],[],[],['50 mg'],M-LOSARTAN 50MG CPR/30
+m - losartan plus ( 50 mg + 12.5 mg ) cpr / 30,['m - losartan'],[],[],[],"['50 mg', '12.5 mg']",M-LOSARTAN PLUS(50MG+12.5MG) CPR/30
+m - losartanamlo 50 mg /5 mg bte 30 cp,['m - losartanamlo'],['30'],[],[],['50 mg /5 mg'],M-LOSARTANAMLO  50MG/5MG BTE 30 CP
+m - metformine plus sr ( 500 mg /2 mg ) cpr / 30,['m - metformine'],['30'],[],[],['500 mg /2 mg'],M-METFORMINE PLUS SR  (500mg/2mg) CPR/30
+m - miconazole creme dermique 20 g,['m - miconazole'],[],['dermique'],[],['20 g'],M-MICONAZOLE CREME DERMIQUE 20G
+m - neomycine 0.35 % creme 10 g,['m - neomycine'],[],[],[],"['0.35 %', '10 g']",M-NEOMYCINE 0.35% CREME 10G
+m - nicardipine 20 mg cpr / 30,['m - nicardipine'],['30'],[],[],['20 mg'],M-NICARDIPINE 20MG CPR/30
+m - oflox 200 mg cpr / 10,['m - oflox'],['10'],[],[],['200 mg'],M-OFLOX 200MG CPR/10
+m - olanzapine 10 mg 30 cpr disp,['m - olanzapine'],['30'],[],[],['10 mg'],M-OLANZAPINE 10MG 30 CPR DISP
+m - oxacilline 1 g iv / im pdr inj + solv 5 ml,['m - oxacilline'],['5 ml'],[],['iv'],['1 g'],M-OXACILLINE 1G IV/IM PDR INJ + SOLV 5ML 
+m - oxacilline 500 mg gelu bte / 24,['m - oxacilline'],['24'],['gelu'],[],['500 mg'],M-OXACILLINE 500MG GELU BTE/24
+m - promethazine sp 100 ml,['m - promethazine'],[],['sp'],[],['100 ml'],M-PROMETHAZINE SP 100ML
+m - silymarin 140 mg cpr / 30,['m - silymarin'],['30'],[],[],['140 mg'],M-SILYMARIN 140MG CPR/30
+m - terbinafine 1% creme 20 g,['m - terbinafine'],[],[],[],"['20 g', '1%']",M-TERBINAFINE 1% CREME 20G
+m - tramadol plus cpr / 20,['tramadol'],[],[],[],['20'],M-TRAMADOL PLUS CPR/20
+m - vitam c 500 mg tamp cpr / 10 x 10,['m - vitam'],[],['tamp'],[],['500 mg'],M-VITAM C 500MG TAMP CPR/ 10X10
+maalox 4.3 mlsb citron sach / 20,"['maalox', 'citron']",['20'],[],['sach'],['4.3 mlsb'],MAALOX 4.3MLSB CITRON SACH/20 
+maalox cpr / 40,['maalox'],[],[],[],['40'],MAALOX CPR/40
+macromycin 1.5 mui spriramycine cp bt / 10 macleods,"['macromycin', 'spriramycine']",[],[],[],['1.5'],MACROMYCIN 1.5MUI Spriramycine CP BT/10 MACLEODS
+macromycine 3 mui cpr / 10,['macromycine'],[],[],[],"['10', '3']",MACROMYCINE 3MUI CPR/10
+madecassol onguent creme 10 g,[],[],[],[],['10 g'],MADECASSOL ONGUENT CREME 10G
+madeglucyl poudre sach / 30 g inp,['madeglucyl'],[],['sach'],['inp'],['30 g'],MADEGLUCYL POUDRE SACH/30G INP
+madetonyl 125 ml inp,['madetonyl'],['125 ml'],[],['inp'],[],MADETONYL 125ML INP
+madetoxyl sp 125 ml inp,['madetoxyl'],['125 ml'],['sp'],['inp'],[],MADETOXYL SP 125ML INP
+madetussyl sp 125 ml inp,['madetussyl'],['125 ml'],['sp'],['inp'],[],MADETUSSYL SP 125ML INP
+madina cr pot / 22 g soamadina,[],[],[],[],[],MADINA CR POT/22G SOAMADINA
+mag 2 amp buv / 30,['mag'],"['30', '2']",['amp'],['buv'],[],MAG 2 AMP BUV/30
+magalu sp fl / 150 ml antiacid / antireflux shifa,"['magalu', 'antiacid']",['150 ml'],[],['sp'],[],MAGALU SP FL/150ML ANTIACID/ANTIREFLUX SHIFA
+magnes direct denk sach / 30,[],[],[],[],[],MAGNES DIRECT DENK SACH/30
+malette elastosport,[],[],[],[],[],MALETTE ELASTOSPORT
+marimer nez bouche hypertonique 100 ml,['marimer'],['100 ml'],"['hypertonique', 'bouche']",[],[],MARIMER NEZ BOUCHE HYPERTONIQUE 100ML 
+masy he evoka 10 ml,[],['10 ml'],[],[],[],MASY HE EVOKA  10ML
+masy pagyl pate gingivale tube / 30 g inp,[],[],[],[],[],MASY PAGYL PATE GINGIVALE TUBE/30G INP
+mavitrika baume tube de 30 g inp,['mavitrika'],[],[],['inp'],[],MAVITRIKA BAUME TUBE DE 30G INP
+maxilase enf / ad sp 125 ml,['maxilase'],['125 ml'],[],[],[],MAXILASE ENF/AD SP 125ML
+medrol 16 mg cpr / 20,['medrol'],['20'],[],[],['16 mg'],MEDROL 16MG CPR/20
+melanov 80 mg cpr bt / 30 microlabs,['melanov'],"['microlabs', '30']",[],[],['80 mg'],MELANOV 80MG CPR BT/30 MICROLABS 
+melmet 500 mg cpr / 10 x 10,['melmet'],['10'],[],[],['500 mg'],MELMET 500MG CPR/10X10
+melmet sr 1000 mg cpr / 30,['melmet sr'],['30'],[],[],['1000 mg'],MELMET SR 1000MG CPR/30
+metclass g 2 2 mg / 500 mg bte / 30,['metclass g 2'],['30'],[],[],"['500 mg', '2 mg']",METCLASS G2 2MG/500MG BTE/30
+metclass sr 500 mg bte / 30,['metclass'],['30'],[],[],['500 mg'],METCLASS SR 500MG BTE/30
+meteospasmyl caps / 20,['meteospasmyl'],[],[],[],"['caps', '20']",METEOSPASMYL CAPS/20
+meteoxane gelu / 60,['meteoxane'],[],['gelu'],[],['60'],METEOXANE GELU/60
+metformin - denk 500 mg cpr / 10 x 10,['metformin - denk'],['10'],[],[],['500 mg'],METFORMIN-DENK 500MG CPR/10X10
+metformin - denk 500 mg cpr /3 x 10,['metformin - denk'],['10'],[],[],['500 mg'],METFORMIN-DENK 500MG CPR/3X10
+metformin - denk 850 mg cpr /2 x 15,['metformin - denk'],['15'],[],[],['850 mg'],METFORMIN-DENK 850MG CPR/2X15
+metformin - denk 850 mg cpr /8 x 15,['metformin - denk'],['15'],[],[],['850 mg'],METFORMIN-DENK 850MG CPR/8X15
+methyldopa 250 mg cpr 10 x 10 ( deska ),['methyldopa'],['10'],[],[],['250 mg'],METHYLDOPA 250MG CPR 10X10(DESKA)
+metoclopramide 10 mg cpr 10 x 10 shifa,['metoclopramide'],['10'],['shifa'],[],['10 mg'],METOCLOPRAMIDE 10MG CPR 10X10 SHIFA
+metoclopramide 10 mg /2 ml bte / 10 amp shifa,['metoclopramide'],['10'],['amp'],[],['10 mg /2 ml'],METOCLOPRAMIDE 10MG/2ML BTE/10 AMP SHIFA 
+metoclopramide 5 mg /5 ml sp 100 ml shifa,['metoclopramide'],['100 ml'],[],['sp'],['5 mg /5 ml'],METOCLOPRAMIDE 5MG/5ML SP 100ML SHIFA
+metronidazole 125 mg sb / 100 ml ( ciron ),"['metronidazole', 'ciron']",['100 ml'],[],['sb'],['125 mg'],METRONIDAZOLE 125MG SB/100ML (CIRON)
+metronidazole 250 mg cpr / 10 x 10 ncpc,['metronidazole'],['10'],[],[],['250 mg'],METRONIDAZOLE 250MG CPR/10X10 NCPC
+metronidazole shifa 125 mg /5 ml susp buv 120 ml,['metronidazole'],['120 ml'],"['susp', 'shifa']",[],['125 mg /5 ml'],METRONIDAZOLE SHIFA 125MG/5ML SUSP BUV120ML
+miconax creme 30 g,['miconax'],[],[],[],['30 g'],MICONAX CREME 30G
+miconaz miconazole ovule bte /3,"['miconazole', 'miconaz']",[],['ovule'],[],[],MICONAZ  Miconazole OVULE BTE/3
+miconaz 2% gel oral t / 20 g,['miconaz'],[],['gel'],['oral t / 20 g'],['2%'],MICONAZ 2% GEL ORAL T/20G
+miconazole 2% creme 30 g deska,['miconazole'],[],['creme'],['deska'],"['30 g', '2%']",MICONAZOLE 2% creme 30g DESKA
+miconazole 2% creme t / 15 g ( deska ph ),['miconazole'],[],['creme t / 15 g'],[],['2%'],MICONAZOLE 2% CREME T/15G (DESKA PH)
+miconazole 2% shifa creme 30 g,['miconazole'],[],['shifa creme'],[],"['30 g', '2%']",MICONAZOLE 2% SHIFA creme 30g
+micozal 2% creme 15 g,['micozal'],[],['creme'],[],"['2%', '15 g']",MICOZAL 2% CREME 15G
+microlax ad canule / 12,[],[],[],[],[],MICROLAX AD CANULE/12
+microlax gel rectal bb b /4,['microlax'],[],"['gel', 'bb']",['rectal'],[],MICROLAX GEL RECTAL BB B/4
+miorel ge 4 mg gelu / 12,['miorel ge'],[],['gelu'],[],['4 mg'],MIOREL GE 4MG GELU/12
+mobitil 15 mg bte / 10,['mobitil'],['10'],[],[],['15 mg'],MOBITIL 15MG BTE/10
+modopar 200 mg / 50 mg boite 60 gelules,['modopar'],['60'],"['boite', 'gelules']",[],"['200 mg', '50 mg']",MODOPAR 200MG/50MG BOITE 60 GELULES 
+monazol 300 mg ovule bte /1,['monazol'],[],[],['ovule'],['300 mg'],MONAZOL 300MG OVULE BTE/1
+mousticologne pompe 50 ml somalco,"['mousticologne pompe', 'somalco']",['50 ml'],[],[],[],MOUSTICOLOGNE POMPE 50ML SOMALCO
+mucomyst 200 mg pdre sach / 18,['mucomyst'],['18'],[],[],['200 mg'],MUCOMYST 200MG PDRE SACH/18
+multi calc + vita cpr / 10 x 2 x 10 ncpc,[],[],[],[],[],MULTI CALC+VITA CPR/10X2X10 NCPC
+multivita cpr / 10 x 10 ncpc,['multivita'],[],[],[],[],MULTIVITA CPR/10X10 NCPC
+multivitamine sp fl / 100 ml deska,['multivitamine'],['100 ml'],['sp'],[],[],MULTIVITAMINE SP FL/100ML DESKA
+mydriaticum cy / 10 ml,['mydriaticum'],['10 ml'],['cy'],[],[],MYDRIATICUM CY/10ML
+natecal d 3 600 mg / 400 ui bte / 60,['natecal d 3'],[],[],[],"['60', '600 mg /', '400']",NATECAL D3 600MG/400UI BTE/60
+"natrixam 1,5 mg / 10 mg cpr b / 30",['natrixam'],[],[],[],"['1,5 mg', '10 mg']","NATRIXAM 1,5MG/10MG CPR B/30"
+"natrixam 1,5 mg /5 mg cpr b / 30",['natrixam'],[],[],[],"['1,5 mg /5 mg']","NATRIXAM 1,5MG/5MG CPR B/30"
+nautamine 90 mg cpr / 20,['nautamine'],['20'],[],[],['90 mg'],NAUTAMINE 90MG CPR/20
+naxi balm baume 12 g,['naxi'],[],['baume'],[],['12 g'],NAXI BALM BAUME 12G
+nazolin xylometazoline shifa 0.1 % fl / 10 ml,['nazolin xylometazoline'],['10 ml'],"['fl', 'shifa']",[],['0.1 %'],NAZOLIN XYLOMETAZOLINE SHIFA 0.1% FL/10ML
+nebiem 2.5 mg nebivolol bte / 30 msn laboratoires,"['nebiem', 'nebivolol']",['30'],['msn'],[],['2.5 mg'],NEBIEM 2.5MG Nebivolol BTE/30 MSN LABORATOIRES
+nebilong 10 mg cpr / 30,['nebilong'],['30'],[],[],['10 mg'],NEBILONG 10MG CPR/30
+nebilong 2.5 mg nebivolol bte / 30 microlabs,"['nebivolol', 'nebilong']","['microlabs', '30']",[],[],['2.5 mg'],NEBILONG 2.5MG Nebivolol BTE/30 MICROLABS
+nebimac nebivolol 10 mg bte / 28 macleods,"['nebivolol', 'nebimac']",['28'],[],[],['10 mg'],NEBIMAC Nebivolol 10mg bte/28MACLEODS
+neomdexsol cy fl /5 ml,['neomdexsol cy fl /5 ml'],[],[],[],[],NEOMDEXSOL CY FL/5ML
+neurogab 150 mg pregabaline gel / 30 macleods,"['pregabaline', 'neurogab']",['30'],"['gel', 'macleods']",[],['150 mg'],NEUROGAB 150MG Pregabaline GEL/30 MACLEODS
+nifcal 10 mg cpr / 30,['nifcal'],['30'],[],[],['10 mg'],NIFCAL 10MG CPR/30
+nifcal 20 mg cpr / 30,['nifcal'],['30'],[],[],['20 mg'],NIFCAL 20MG CPR/30
+nifedi - denk 10 mg ret cpr / 10 x 10,['nifedi - denk'],[],[],[],['10 mg'],NIFEDI-DENK 10MG RET CPR/10X10
+nifedi - denk 20 mg ret cpr / 10 x 10,['nifedi - denk'],[],[],[],['20 mg'],NIFEDI-DENK 20MG RET CPR/10X10
+nifedi - denk 20 mg ret cpr /3 x 10,['nifedi - denk'],[],[],[],['20 mg'],NIFEDI-DENK 20MG RET CPR/3X10
+nifedipine 20 mg cpr / 10 x 10 ( deska ph ),['nifedipine'],[],[],[],['20 mg'],NIFEDIPINE 20MG CPR/10X10 (DESKA PH)
+niflugel gel dermique 60 g,['niflugel'],[],['gel'],[],['60 g'],NIFLUGEL GEL DERMIQUE 60G
+nifluril 250 mg gelu / 30,['nifluril'],['30'],['gelu'],[],['250 mg'],NIFLURIL 250MG GELU/30
+nifluril 400 mg enf sup /8,['nifluril'],[],[],['sup'],['400 mg'],NIFLURIL 400MG ENF SUP/8
+nivea deo aero invis bla & whi men 200 ml,[],['200 ml'],[],[],[],NIVEA DEO AERO INVIS BLA&WHI  MEN 200ML
+no spa 40 mg cpr / 100,[],[],[],[],"['100', '40 mg']",NO SPA 40MG CPR/100
+nootropyl sol buv 125 ml,['nootropyl'],['125 ml'],['sol'],[],[],NOOTROPYL SOL BUV 125ML
+novaten 50 mg cpr / 28,['novaten'],['28'],[],[],['50 mg'],NOVATEN  50MG CPR/28
+novaten am cpr / 28,[],[],[],[],[],NOVATEN AM CPR/28
+nozinan 25 mg cpr / 20,['nozinan'],['20'],[],[],['25 mg'],NOZINAN  25MG CPR/20
+nozinan 100 mg cpr / 20,['nozinan'],['20'],[],[],['100 mg'],NOZINAN 100MG CPR/20
+nucleo cmp forte gelu / 30,[],['30'],[],[],[],NUCLEO CMP FORTE GELU/30
+nugrel 75 mg cpr / 30,['nugrel'],['30'],[],[],['75 mg'],NUGREL 75MG CPR/30
+nutri - fort multivit + oe 100 ml ncpc,['multivit'],['100 ml'],[],[],[],NUTRI-FORT MULTIVIT+OE 100ML NCPC
+nutrifiber poudre bte / 10 sachet de 4.5 g,[],[],[],[],['g'],NUTRIFIBER POUDRE BTE/10 sachet de 4.5g
+nystatine 100000 ui cpr vag bte / 100 deska,['nystatine'],[],[],[],[],NYSTATINE 100000UI CPR VAG BTE/100 DESKA
+ody fery anaty pdr sach 30 g inp,[],[],[],[],[],ODY FERY ANATY PDR SACH 30G INP
+ody fery meva pommade tube de 30 g inp,[],[],[],[],[],ODY FERY MEVA POMMADE TUBE DE 30G INP
+ody vato 45 infusettes masy 5 g inp,[],[],[],[],[],ODY VATO 45 INFUSETTES MASY 5G INP 
+odygrip ( para + cafeine + chlorph ) cpr /4 holden,['odygrip'],[],[],[],[],ODYGRIP (Para+cafeine+chlorph) CPR/4 HOLDEN
+oflocet sol auric 20 unidoses,['oflocet'],[],[],[],[],OFLOCET SOL AURIC 20 UNIDOSES
+olmat 40 mg olmesartan bte / 30,"['olmesartan', 'olmat']",['30'],[],[],['40 mg'],OLMAT 40MG OLMESARTAN BTE/30
+olmesar 20 mg cpr / 28,['olmesar'],['28'],[],[],['20 mg'],OLMESAR 20MG CPR/28
+olmesar h 20 mg / 12.5 mg cpr / 28 macleods,['olmesar h'],['28'],['macleods'],[],"['20 mg', '12.5 mg']",OLMESAR H 20mg/12.5mg CPR/28 MACLEODS
+omeprazole 20 mg gelu 10 x 10 shifa ( opral ),['omeprazole'],['10'],['gelu'],[],['20 mg'],OMEPRAZOLE 20MG GELU 10X10 SHIFA (OPRAL)
+omeprazole 40 mg inj + eppi shifa /1,"['omeprazole', 'eppi']",[],['shifa'],['inj'],['40 mg'],OMEPRAZOLE 40 MG INJ+EPPI SHIFA /1 
+omeprazole 40 mg inj bte / 10 deska,['omeprazole'],['10'],[],[],['40 mg'],OMEPRAZOLE 40MG INJ BTE/10 DESKA 
+omlink 20 mg gelu /7 x 2,['omlink'],['2'],[],['gelu'],['20 mg'],OMLINK 20MG GELU/7X2
+omnifix hypoallerg elastique hartmann sparadrap 10 cmx 5 m,[],[],[],[],[],OMNIFIX hypoallerg Elastique Hartmann sparadrap 10cmx5m
+ophtadex cy fl /5 ml ( ciron ),['ophtadex cy fl /5 ml'],[],[],[],[],OPHTADEX CY FL/5ML (CIRON)
+opticron 2% cy fl /5 ml,['opticron'],[],['cy fl /5 ml'],[],['2%'],OPTICRON 2% CY FL/5ML
+orelox 200 mg cpr / 10,['orelox'],[],[],[],['200 mg'],ORELOX 200MG CPR/10
+orelox ped 40 mg /5 ml gran 100 doses,['orelox'],['100'],['gran'],[],['40 mg /5 ml'],ORELOX PED 40MG/5ML GRAN 100DOSES
+ornilox ( 500 + 200 mg ) cpr / 10,['ornilox'],[],[],[],"['200 mg', '500']",ORNILOX (500+200MG) CPR/10
+oroken 40 mg nn pps 40 ml,[],['40 ml'],[],[],['40 mg'],OROKEN  40MG NN  PPS 40ML
+oroken 100 mg enf pps 40 ml,"['oroken', 'pps']",['40 ml'],[],[],['100 mg'],OROKEN 100MG ENF PPS 40ML
+oroken 200 mg cpr /8,[],[],[],[],['200 mg'],OROKEN 200MG CPR/8
+otipax gtte auric 16 g,['otipax'],[],['gtte'],[],['16 g'],OTIPAX GTTE AURIC 16G
+otrivine 0.1 % adulte gtte nas 10 ml,['otrivine'],['10 ml'],"['gtte', 'adulte']",[],['0.1 %'],OTRIVINE 0.1% ADULTE GTTE NAS 10ML
+oxymetre,['oxymetre'],[],[],[],[],OXYMETRE
+oxymetre pulse,[],[],[],[],[],OXYMETRE PULSE
+paidofebril sirop fl / 200 ml,"['sirop fl', 'paidofebril']",[],[],[],['200 ml'],PAIDOFEBRIL SIROP FL/200ML
+paludoxine 525 mg cpr /3,['paludoxine'],[],[],[],['525 mg'],PALUDOXINE 525MG CPR/3
+panadol 500 mg cpr effv b / 12,['panadol'],[],[],[],['500 mg'],PANADOL 500MG CPR EFFV B/12
+panto denk 20 pantoprazole 20 mg cp bte / 28,"['panto denk', 'pantoprazole']",['28'],[],[],"['20', '20 mg']",PANTO DENK 20 Pantoprazole 20mg CP BTE/28 
+panto denk 40 pantoprazole 40 mg cp bte / 28,"['panto denk', 'pantoprazole']",['28'],[],[],"['40', '40 mg']",PANTO DENK 40 Pantoprazole 40mg CP BTE/28 
+pantonex dr 40 mg b / 30 cp,['pantonex dr'],[],[],[],['40 mg'],PANTONEX DR 40MG B/30 CP 
+papazyme cp eff /2*4,['papazyme'],[],[],[],[],PAPAZYME CP EFF/2*4
+paracetamol 125 /5 ml sp 100 ml ncpc,['paracetamol'],['100 ml'],[],['sp'],['125 /5 ml'],PARACETAMOL 125/5ML SP 100ML NCPC
+paracetamol 1 g / 100 ml sol perf fl / 100 ml deska,['paracetamol'],['100 ml'],['sol'],[],['1 g / 100 ml'],PARACETAMOL 1G/100ML SOL PERF FL/100ML DESKA 
+paracetamol 500 mg cpr 10 x 10 shifa ( sandol ),['paracetamol'],['10'],[],[],['500 mg'],PARACETAMOL 500MG CPR 10X10 SHIFA (SANDOL)
+paracetamol 500 mg cpr / 10 x 10 ncpc,['paracetamol'],['10'],[],[],['500 mg'],PARACETAMOL 500MG CPR/10X10 NCPC
+parafizz 500 mg cpr eff / 12 x 4,['parafizz'],['4'],[],[],['500 mg'],PARAFIZZ 500MG CPR EFF/12X4
+paragesic susp buv fl 100 ml ciron,"['paragesic', 'ciron']",['100 ml'],[],[],[],PARAGESIC SUSP BUV FL 100ML CIRON
+peitel 0.25 % creme t / 30 g,['peitel'],[],[],[],"['0.25 %', '30 g']",PEITEL 0.25% CREME T/30G
+penicilline 1 m ui fl /1 ncpc,['penicilline'],['1 m'],[],[],[],PENICILLINE 1M UI FL/1  NCPC
+penicilline 5 mui poudre inj flacon /1 ncpc,['penicilline'],[],['mui'],[],['5'],PENICILLINE 5MUI POUDRE INJ FLACON/1 NCPC
+pepsane gel 10 g sach / 30,['pepsane'],['30'],"['gel', 'sach']",[],['10 g'],PEPSANE GEL 10G SACH/30
+perfuseur avec site injection en y /1 shifa,[],[],[],[],[],PERFUSEUR AVEC SITE INJECTION EN Y /1 SHIFA
+permixon 160 mg gelu / 60,['permixon'],[],['gelu'],[],"['60', '160 mg']",PERMIXON 160MG GELU/60
+pevaryl 1% solution spray 30 g,['pevaryl'],[],"['spray', 'solution']",[],"['30 g', '1%']",PEVARYL 1% SOLUTION SPRAY 30G
+phenergan 25 mg cpr / 20,['phenergan'],['20'],[],[],['25 mg'],PHENERGAN 25MG CPR/20
+phenobarbital 50 mg cpr / 10 * 10 ciron,"['phenobarbital', 'ciron']",[],[],[],['50 mg'],PHENOBARBITAL 50MG CPR/10*10 CIRON
+phi pommade 22 g antiride hydratante soamadina,"['hydratante', 'phi', 'antiride', 'soamadina', 'pommade']",[],[],[],['22 g'],PHI POMMADE 22G ANTIRIDE HYDRATANTE SOAMADINA
+physiodose serum physiologique bte / 40 gilbert,[],[],[],[],[],PHYSIODOSE SERUM PHYSIOLOGIQUE BTE/40 GILBERT
+phytoral sha 100 ml,[],['100 ml'],[],[],[],PHYTORAL SHA 100ML
+picot 2 eme age lait infantile 400 g,[],[],[],[],['400 g'],PICOT 2 eme age LAIT INFANTILE 400G
+picot ar ( anti - regurgitation )  1 er age 800 g,[],[],[],[],[],PICOT AR (Anti-Regurgitation)  1 ER age 800G
+picot lait 3 eme age bt / 800 g,[],[],[],[],[],PICOT LAIT 3EME AGE BT/800G
+"pill 72 0,75 mg cpr /2 cipla ( levonorgestrel )",['cipla'],[],['pill'],[],"['0,75 mg']","PILL 72 0,75MG CPR/2 CIPLA (levonorgestrel)"
+pinkoo sp 120 ml,[],['ml'],[],[],[],PINKOO SP 120ML
+polyfresh collyre unidoses 4 ml bte / 30,[],"['4 ml', '30']",[],[],[],POLYFRESH COLLYRE UNIDOSES 4ML BTE/30
+polygynax caps vag / 12,[],[],[],[],[],POLYGYNAX CAPS VAG/12
+polygynax caps vag /6,[],[],[],[],[],POLYGYNAX CAPS VAG/6
+polysilane upsa gel sach / 12,[],[],['gel'],[],[],POLYSILANE UPSA GEL SACH/12
+positon creme 30 g,[],[],[],[],['30'],POSITON CREME 30G
+positon pde 30 g,['positon pde'],[],[],[],['30 g'],POSITON PDE 30G
+potassium chlorure 10 % amp inj / 10 cooper,['potassium chlorure'],['10'],['amp'],[],['10 %'],POTASSIUM CHLORURE 10% AMP INJ/10 COOPER
+potex 1.5 mg cpr /1  ( levonorgestrel ),"['potex', 'levonorgestrel']",[],[],[],['1.5 mg'],POTEX 1.5MG CPR/1  (levonorgestrel)
+praziquantel 600 mg cpr / 10 * 10 deska ph,['praziquantel'],['10'],[],[],['600 mg'],PRAZIQUANTEL 600mg cpr/10*10 DESKA PH
+prednisol 20 mg bte / 10 x 10,['prednisol'],['10'],[],[],['20 mg'],PREDNISOL 20MG BTE/10X10
+prednisolone 5 mg cpr / 10 * 10 shifa,['prednisolone'],[],[],[],['5 mg'],PREDNISOLONE 5MG CPR/10*10 SHIFA
+prednisolone 5 mg cpr / 10 x 10 ncpc,['prednisolone'],['10'],[],[],['5 mg'],PREDNISOLONE 5MG CPR/10X10 NCPC
+"pregnon 0,75 mg cpr bte /2 ( levonorgestrel )","['pregnon', 'levonorgestrel']",[],[],[],"['0,75 mg']","PREGNON 0,75MG CPR BTE/2 (levonorgestrel)"
+prenatal denk cpr /3 x 10,[],[],[],[],[],PRENATAL DENK CPR/3X10
+primolut nor cpr / 30,[],[],[],[],[],PRIMOLUT NOR CPR/30
+primperan sol buv 200 ml,"['primperan', 'buv']",['200 ml'],[],[],[],PRIMPERAN SOL BUV 200ML
+profenac gel 30 g ( diclofenac ),['profenac'],[],['gel'],[],['30 g'],PROFENAC GEL 30G (Diclofenac)
+profenid 50 mg gelu / 24,['profenid'],['24'],['gelu'],[],['50 mg'],PROFENID 50MG GELU/24
+progestogel gel 80 g,['progestogel'],[],['gel'],[],['80 g'],PROGESTOGEL GEL 80G
+promethazine 5 mg /5 ml s . b fl / 100 ml ciron,"['promethazine', 'ciron']",['100 ml'],[],[],['5 mg /5 ml'],PROMETHAZINE 5MG/5ML S.B FL/100ML CIRON
+propranolol 40 mg cpr / 10 * 10 deska,['propranolol'],[],[],[],['40 mg'],PROPRANOLOL 40MG CPR /10*10 DESKA
+prozac 20 mg gelu / 14,['prozac'],['14'],['gelu'],[],['20 mg'],PROZAC 20MG GELU/14
+pulmokof antitussif sp 100 ml,['pulmokof antitussif'],['100 ml'],[],['sp'],[],PULMOKOF ANTITUSSIF SP 100ML
+pyloocain pde av cannule 30 g galentic,['pyloocain pde'],[],['galentic'],['av cannule'],['30 g'],PYLOOCAIN  PDE AV CANNULE 30G GALENTIC
+pyostacine 500 mg cpr / 16,['pyostacine'],[],[],[],['500 mg'],PYOSTACINE 500MG CPR/16
+rantudil 90 mg retard gelu / 20,['rantudil'],['20'],['gelu'],[],['90 mg'],RANTUDIL 90mg Retard GELU /20 
+rapiclav 500 mg / 125 mg cpr / 21 ipca,['rapiclav'],['21'],[],[],"['500 mg', '125 mg']",RAPICLAV 500MG/125MG CPR/21 IPCA
+recharge active denk stick,[],[],[],[],[],RECHARGE ACTIVE DENK STICK
+revitalose amp buv / 10 x 2,['revitalose'],['2'],['amp'],['buv'],[],REVITALOSE AMP BUV/10X2
+rhinathiol prom sp 125 ml,['rhinathiol'],['125 ml'],"['prom', 'sp']",[],[],RHINATHIOL PROM SP 125ML
+rhinocort 64 mcg pulv nas 120 doses,['rhinocort'],[],[],['pulv'],['64 mcg'],RHINOCORT 64MCG PULV NAS 120DOSES
+ringer lactate fl / 500 ml shimen,[],[],[],[],['ml'],RINGER LACTATE FL/500ML SHIMEN
+rosumac 10 rosuvastatine 10 mg cpr b / 30 macleods,"['rosuvastatine', 'rosumac']",[],[],[],"['10 mg', '10']",ROSUMAC 10 Rosuvastatine 10mg CPR B/30 MACLEODS
+rosutor 10 mg bte / 30,['rosutor'],['30'],[],[],['10 mg'],ROSUTOR 10MG BTE/30
+rosutor rosuvastatine 20 mg cpr / 30,"['rosuvastatine', 'rosutor']",['30'],[],[],['20 mg'],ROSUTOR Rosuvastatine 20MG CPR/30 
+rovamycine 3.0 m cpr / 10,['rovamycine'],['10'],[],[],['3.0 m'],ROVAMYCINE 3.0M CPR/10
+rox 150 roxithromycine 150 mg cpr / 10 global ph,"['rox', 'roxithromycine']",[],[],[],"['150 mg', '150']",ROX 150 Roxithromycine 150mg CPR/10 GLOBAL PH 
+rubigel diclofenac galentic tbe / 30 g,"['diclofenac galentic tbe / 30 g', 'rubigel']",[],[],[],[],RUBIGEL Diclofenac GALENTIC TBE/30G
+sachet mm 35 x 12 x 20 cm paquet / 500 shifa,[],[],[],[],[],SACHET MM 35X12X20 CM PAQUET/500 SHIFA 
+sachet pm 25 x 12 x 15 cm paquet / 1000 shifa,[],[],[],[],[],SACHET PM 25X12X15 CM PAQUET/1000 SHIFA
+sacs cabas 80 cm / 25,[],[],[],[],[],SACS CABAS 80CM /25
+saforelle savon liq 100 ml,['saforelle savon'],['100 ml'],['liq'],[],[],SAFORELLE SAVON LIQ 100ML
+saforelle savon liq 250 ml,['saforelle savon'],['250 ml'],['liq'],[],[],SAFORELLE SAVON LIQ 250ML
+saforelle savon pain 100 g,['saforelle savon pain'],[],[],[],['100 g'],SAFORELLE SAVON PAIN 100G
+salbutamol 0.5 mg /1 ml sol inj amp / 50 ciron,"['ciron', 'salbutamol']",['50'],['sol'],['inj'],['0.5 mg /1 ml'],SALBUTAMOL 0.5MG/1ML SOL INJ AMP/50 CIRON
+salbutamol aerosol 200 doses ( deska ph ),['salbutamol'],['200 doses'],['aerosol'],[],[],SALBUTAMOL AEROSOL 200 DOSES (DESKA PH)
+salbutamol aerosol 200 doses hd,['salbutamol'],['200'],['aerosol'],[],[],SALBUTAMOL AEROSOL 200 DOSES HD
+sargenor 1 g amp buv / 20,['sargenor'],['20'],['amp'],['buv'],['1 g'],SARGENOR 1G AMP BUV/20
+satrin 10 mg cpr bte 10 * 10 lincoln,"['satrin', 'lincoln']",[],[],[],['10 mg'],SATRIN 10MG CPR BTE 10*10 LINCOLN
+savon amincissant soamadina 85 g,"['savon amincissant', 'soamadina']",[],[],[],['85 g'],SAVON AMINCISSANT SOAMADINA 85G
+savon soa corps soamadina 100 g,"['savon', 'soamadina']",[],[],[],['100 g'],SAVON SOA CORPS SOAMADINA 100G
+savon soa cuir chevelu,['savon'],[],[],[],[],SAVON SOA CUIR CHEVELU
+savon soa repousse,['savon'],[],[],[],[],SAVON SOA REPOUSSE
+scarid gel tube / 15 g,[],['g'],[],[],[],SCARID GEL TUBE/15G
+secnol 2 g granulee sach /1,['secnol'],[],"['sach', 'granulee']",[],['2 g'],SECNOL 2G GRANULEE SACH/1
+sectral 200 mg cpr / 30,['sectral'],['30'],[],[],['200 mg'],SECTRAL 200MG CPR/30
+septimyl chlorhexidine spray 0.5 % 50 ml,['septimyl chlorhexidine'],['50 ml'],['spray'],[],['0.5 %'],SEPTIMYL CHLORHEXIDINE SPRAY 0.5% 50ML
+septimyl chlorhexidine unidose 0.5 % 5 ml bte / 10,['septimyl chlorhexidine unidose'],"['5 ml', '10']",[],[],['0.5 %'],SEPTIMYL CHLORHEXIDINE UNIDOSE 0.5% 5ML  BTE/10
+septimyl solution spray 100 ml,['septimyl'],['100 ml'],"['spray', 'solution']",[],[],SEPTIMYL SOLUTION SPRAY 100ML
+serdorel 75 mg cpr b / 28,['serdorel'],[],[],[],['75 mg'],SERDOREL 75MG CPR B/28 
+seretide diskus 250 / 50 60 doses,['seretide'],['60'],['diskus'],[],['250 / 50'],SERETIDE DISKUS 250/50 60DOSES
+seringue 10 ml a / a bte / 100 deska,['seringue'],"['10 ml', '100']",[],[],[],SERINGUE 10ML A/A BTE/100 DESKA
+seringue 20 ml avec aiguille / 50,['seringue'],"['20 ml', '50']",[],['avec'],[],SERINGUE 20ML AVEC AIGUILLE/50
+seringue 50 ml a / a bte / 25 deska,['seringue'],"['50 ml', '25']",[],[],[],SERINGUE 50ML A/A BTE/25 DESKA
+seringue 5 ml a / a bte / 100,['seringue'],"['5 ml', '100']",[],[],[],SERINGUE 5ML A/A BTE/100
+serum glucose hyp 10 % 500 ml shimen,"['hyp', 'shimen']",['500 ml'],[],[],['10'],SERUM GLUCOSE HYP 10% 500ML SHIMEN
+serum glucose hyp 15 % 500 ml shimen,"['hyp', 'shimen']",['500 ml'],[],[],['15 %'],SERUM GLUCOSE HYP 15% 500ML SHIMEN
+serum glucose isot 5% 500 ml shimen,[],['500 ml'],[],[],[],SERUM GLUCOSE ISOT 5% 500ML SHIMEN
+serum sale isotonique 0.9 % 100 ml shimen,['isotonique'],['100 ml'],[],[],['0.9 %'],SERUM SALE ISOTONIQUE 0.9% 100ML SHIMEN
+serum sale isotonique 0.9 % 500 ml shimen,"['isotonique', 'shimen']",['500 ml'],[],[],['0.9 %'],SERUM SALE ISOTONIQUE 0.9% 500ML SHIMEN
+silagra 50 mg cpr /4 ( cipla ),['silagra'],[],[],[],['50 mg'],SILAGRA 50MG CPR/4 (CIPLA)
+sildenafil shifa 100 mg bte /4,['sildenafil'],[],['shifa'],[],['100 mg'],SILDENAFIL SHIFA 100MG BTE/4
+sildenafil shifa 50 mg cpr /4,['sildenafil'],[],['shifa'],[],['50 mg'],SILDENAFIL SHIFA 50MG CPR/4
+sildenax 50 mg cpr /4,['sildenax'],[],[],[],['50 mg'],SILDENAX 50MG CPR/4
+silybon 140 mg bte / 30,['silybon'],['30'],[],[],['140 mg'],SILYBON 140MG BTE/30
+simva - denk 20 mg cpr /3 x 10,['simva - denk'],['10'],[],[],['20 mg'],SIMVA-DENK 20MG CPR/3X10
+simva - denk 40 mg cpr /3 x 10,['simva - denk'],['10'],[],[],['40 mg'],SIMVA-DENK 40MG CPR/3X10
+sirop farmad ad sp 150 ml,['sirop farmad'],['150 ml'],[],[],[],SIROP FARMAD AD  SP 150ML
+sirop farmad ad sp 60 ml,['sirop farmad'],['60 ml'],[],[],[],SIROP FARMAD AD SP 60ML
+sirop farmad bb sp 125 ml,['sirop farmad'],['125 ml'],"['sp', 'bb']",[],[],SIROP FARMAD BB  SP 125ML
+sirop farmad bb sp 60 ml,['sirop farmad'],['60 ml'],"['sp', 'bb']",[],[],SIROP FARMAD BB SP 60ML
+sitamac 100 mg sitagliptine comprimes bt / 30 macleods,"['sitamac', 'sitagliptine']",['30'],['macleods'],[],['100 mg'],SITAMAC 100MG Sitagliptine comprimes bt/30 MACLEODS
+sitamac 50 mg sitagliptine bte / 30 macleods,"['sitamac', 'sitagliptine']",['30'],[],[],['50 mg'],SITAMAC 50MG Sitagliptine bte/30 MACLEODS
+sitamac m 500 / 50 mg metformin sitagliptine bte / 30 macleods,"['sitamac m', 'metformin', 'sitagliptine']",['30'],['macleods'],[],"['50 mg', '500']",SITAMAC M 500/50mg Metformin Sitagliptine bte/30 MACLEODS
+skiacol cy 0.5 ml fl /1,['skiacol'],[],['fl'],[],['0.5 ml'],SKIACOL CY 0.5ML FL/1
+smecta 3 g sach / 30,['smecta'],['30'],['sach'],[],['3 g'],SMECTA 3G SACH/30
+smecta sach / 10,['smecta'],[],[],['sach'],['10'],SMECTA SACH/10
+smecta sach / 60,['smecta'],[],[],['sach'],['60'],SMECTA SACH/60
+soft drops cy 10 ml,[],['10 ml'],[],[],[],SOFT DROPS CY 10ML
+solacy pediatrique bte / 60 cpr pour susp buvable,[],[],[],[],[],SOLACY PEDIATRIQUE BTE/60 CPR POUR SUSP BUVABLE
+solfer lite 50 mg / 350 mg gelules bte / 30,['solfer lite'],['30'],['gelules'],[],"['50 mg', '350 mg']",SOLFER LITE 50MG/350MG  GELULES BTE/30
+solu - medrol 120 mg inj pdre + solv,['solu - medrol'],[],[],[],['120 mg'],SOLU-MEDROL 120MG INJ PDRE+SOLV
+soluvox pastilles a sucer boite de 10 x 10,['soluvox'],[],['sucer'],[],[],SOLUVOX PASTILLES A SUCER  BOITE DE 10X10
+sparadrap labell perfore 5 m x 18 cm,[],[],[],[],[],SPARADRAP LABELL PERFORE 5M X 18 CM 
+spirex plus 1.5 mui / 250 mg cpr b / 20,['spirex'],[],[],[],"['250 mg', '1.5 mui']",SPIREX PLUS 1.5MUI/250MG CPR B/20 
+sro serum de rehydratation orale 20.5 g b / 50 sch m & s care,[],[],[],[],['20.5 g'],SRO Serum de Rehydratation Orale 20.5g b/50 sch M&S CARE
+stablon 12.5 mg drag / 30,['stablon'],[],[],[],['12.5 mg drag / 30'],STABLON 12.5MG DRAG/30
+staturic 40 mg cpr / 30 msn,['staturic'],['30'],[],[],['40 mg'],STATURIC 40MG CPR/30 MSN
+staturic 80 mg febuxostat cpr / 30 msn,"['staturic', 'febuxostat']",['30'],[],[],['80 mg'],STATURIC 80MG Febuxostat CPR/30 MSN
+sterimar bebe hygiene f / 100 ml,[],[],[],[],[],STERIMAR BEBE HYGIENE F/100ML
+sterimar hyg / conf sol nas aerosol / 100 ml,[],['100 ml'],"['hyg / conf sol nas', 'aerosol']",[],[],STERIMAR HYG/CONF SOL NAS AEROSOL/100ML
+sterogyl gttes fl / 20 ml,['sterogyl'],['20 ml'],['gttes'],[],[],STEROGYL GTTES FL/20ML
+stethoscope listoner ad noir,[],[],[],[],[],STETHOSCOPE LISTONER AD NOIR
+stethoscope listoner ped azur,[],[],[],[],[],STETHOSCOPE LISTONER PED AZUR
+stethoscope simple pavillon helm,[],[],[],[],[],STETHOSCOPE SIMPLE PAVILLON HELM
+stethoscope thf ii cardio ad noir,[],[],[],[],[],STETHOSCOPE THF II CARDIO AD NOIR
+stimol amp buv b / 18,['stimol'],[],['amp'],['buv'],[],STIMOL AMP BUV B/18
+stimol sol buv scht / 18,[],[],[],[],[],STIMOL SOL BUV SCHT/18
+stresam gelu / 24,['stresam'],['24'],[],['gelu'],[],STRESAM GELU/24
+surbronc ambroxol sirop fl / 100 ml sans sucre,"['surbronc', 'ambroxol']",['100 ml'],"['sans', 'sucre']",[],[],SURBRONC Ambroxol sirop fl/100ml sans sucre
+suvitra 750 mg levetiracetam bte / 30,"['levetiracetam', 'suvitra']",['30'],[],[],['750 mg'],SUVITRA 750MG Levetiracetam bte/30
+synergon inj amp /3,[],[],[],[],[],SYNERGON INJ AMP/3
+syntrexa 10 mg bte / 30,['syntrexa'],['30'],[],[],['10 mg'],SYNTREXA 10MG BTE/30
+syschol 500 mg citicoline cpr / 30,"['citicoline', 'syschol']",['30'],[],[],['500 mg'],SYSCHOL 500mg CITICOLINE  CPR/30
+syxten 5% sp fl / 100 ml,['syxten'],['100 ml'],[],['sp fl'],['5%'],SYXTEN 5% SP FL/100ML
+talc babidiana mon pti talc bte carton 70 gx 6,[],[],[],[],[],TALC BABIDIANA MON PTI TALC BTE CARTON 70GX6
+talc somalco poudreuse bleu 100 g,['somalco'],[],[],[],['100 g'],TALC SOMALCO POUDREUSE BLEU 100G
+talc somalco poudreuse bleu 50 g,['somalco'],[],[],[],['50 g'],TALC SOMALCO POUDREUSE BLEU 50G
+talc somalco poudreuse rose 100 g,['somalco'],[],[],[],['100 g'],TALC SOMALCO POUDREUSE ROSE 100G
+talc somalco poudreuse rose 50 g,['somalco'],[],[],[],['50 g'],TALC SOMALCO POUDREUSE ROSE 50G
+tamsumac lp 0.4 mg tamsulosine cp boite / 30,"['tamsumac', 'tamsulosine']",['30'],['lp'],[],['0.4 mg'],TAMSUMAC LP 0.4MG Tamsulosine CP BOITE/30
+tanakan cpr / 30,[],[],[],[],[],TANAKAN CPR/30
+tanakan gtte 30 ml,['tanakan'],['30 ml'],['gtte'],[],[],TANAKAN GTTE 30ML
+tardyferon b 9 cpr / 30,['tardyferon'],[],[],[],['30'],TARDYFERON B9 CPR/30
+tareg 160 mg bte / 30,['tareg'],['30'],[],[],['160 mg'],TAREG 160MG BTE/30
+tareg 160 mg cpr / 28,['tareg'],['28'],[],[],['160 mg'],TAREG 160MG CPR/28
+tareg 80 mg cpr / 28,['tareg'],['28'],[],[],['80 mg'],TAREG 80MG CPR/28
+tegretol lp 400 mg cpr / 30,['tegretol'],['30'],['lp'],[],['400 mg'],TEGRETOL LP 400MG CPR/30
+tenormine 50 mg cpr / 30,['tenormine'],['30'],[],[],['50 mg'],TENORMINE  50MG CPR/30
+tenormine 100 mg cpr / 30,['tenormine'],['30'],[],[],['100 mg'],TENORMINE 100MG CPR/30
+tensiom enf fmm,[],[],[],[],[],TENSIOM ENF FMM
+tensiom lian class obese gris,[],[],[],[],[],TENSIOM LIAN CLASS OBESE GRIS
+tensiom lian coul enf motifs,[],[],[],[],[],TENSIOM LIAN COUL ENF MOTIFS
+tensiom lian enf azur,[],[],[],[],[],TENSIOM LIAN ENF AZUR
+tensiom maxi +2 bur ad,['tensiom'],[],['bur'],[],[],TENSIOM MAXI+2 BUR AD
+tensiom maxi +2 mural orient ad,[],[],[],[],[],TENSIOM MAXI+2 MURAL ORIENT AD
+tensiom v . l coul velcr enf motif,[],[],[],[],[],TENSIOM V.L COUL VELCR ENF MOTIF
+tensiom v . l sangl enf marine,[],[],[],[],[],TENSIOM V.L SANGL ENF MARINE
+tensiom v . l velcr enf gris,[],[],[],[],[],TENSIOM V.L VELCR ENF GRIS
+tensiom v . l velcro obese marine,[],[],[],[],[],TENSIOM V.L VELCRO OBESE MARINE
+tensionorme cpr / 24,[],[],[],[],[],TENSIONORME CPR/24
+tercian 40 mg / ml gouttes fl / 30 ml,['tercian'],['30 ml'],['gouttes'],[],['40 mg / ml'],TERCIAN 40MG/ML GOUTTES FL/30ML
+"tess 0,1 % pate buccale t /5 g",[],[],[],[],[],"TESS 0,1% PATE BUCCALE T/5G"
+test de grossesse bandelette shifa bte /1,[],[],[],[],[],TEST DE GROSSESSE BANDELETTE SHIFA BTE/1
+tetracycline 250 mg gelu / 10 x 10 ncpc,['tetracycline'],['10'],['gelu'],[],['250 mg'],TETRACYCLINE 250MG GELU/10X10 NCPC
+tiapridal 100 mg cpr / 20,['tiapridal'],['20'],[],[],['100 mg'],TIAPRIDAL 100MG CPR/20
+tilyptin 20 mg teneligliptine cpr pelli b / 30,"['teneligliptine', 'tilyptin']",[],[],[],['20 mg'],TILYPTIN 20MG TENELIGLIPTINE CPR PELLI B/30
+timosol cy /5 ml,['timosol cy /5 ml'],[],[],[],[],TIMOSOL CY/5ML
+tinazol 500 mg cpr /4,['tinazol'],[],[],[],['500 mg'],TINAZOL 500MG CPR/4
+tiorfan 100 mg ad gelu / 20,['tiorfan'],['20'],[],['gelu'],['100 mg'],TIORFAN 100MG AD GELU/20
+tiorfan 10 mg nn sach / 16,['tiorfan'],['16'],[],[],['10 mg'],TIORFAN 10MG NN SACH/16
+tobrex 0.3 % collyre f /5 ml,['tobrex'],[],['collyre f /5 ml'],[],['0.3 %'],TOBREX 0.3% COLLYRE F/5ML
+toco 500 mg caps b / 30,['toco'],[],['caps'],[],['500 mg'],TOCO 500MG CAPS B/30
+toflox 200 mg boite / 10 cpr,['toflox'],[],[],[],['200 mg'],TOFLOX 200MG BOITE/10 CPR
+toras - denk 10 mg cpr /3 x 10,['toras - denk'],[],[],[],['10 mg'],TORAS-DENK 10MG CPR/3X10
+torsinex 10 mg cpr /3* 10,['torsinex'],[],[],[],['10 mg'],TORSINEX 10MG CPR /3*10
+torsinex 20 mg cpr / 30,['torsinex'],['30'],[],[],['20 mg'],TORSINEX 20MG CPR/30
+tot hema amp buv b / 20,[],[],[],[],[],TOT HEMA AMP BUV B/20
+tramapa 37.5 mg / 325 mg cp / 20,['tramapa'],['20'],[],[],"['37.5 mg', '325 mg']",TRAMAPA 37.5MG/325MG CP/20
+tranxene 5 mg gelu / 30,['tranxene'],['30'],['gelu'],[],['5 mg'],TRANXENE  5MG GELU/30
+tres orix forte sol buv 250 ml,['orix'],['250 ml'],[],[],[],TRES ORIX FORTE SOL BUV 250ML
+tres orix forte sp 100 ml,[],['100 ml'],[],['sp'],[],TRES ORIX FORTE SP 100ML
+triam - denk 40 mg /1 ml inj bte / 10,['triam - denk'],[],[],[],['40 mg /1 ml'],TRIAM-DENK 40MG/1ML INJ BTE/10
+triatec 5 mg cpr / 30,['triatec'],['30'],[],[],['5 mg'],TRIATEC  5MG CPR/30
+triatec 10 mg cpr / 30,['triatec'],['30'],[],[],['10 mg'],TRIATEC 10MG CPR/30
+tridesonit cr derm 0.05 % bte / 30 g,['tridesonit'],['30 g'],[],[],['0.05 %'],TRIDESONIT CR DERM 0.05% BTE/30G
+"trillerg 0,4 mg / 0,5 mg 10 ml collyre",['trillerg'],['10 ml'],['collyre'],[],"['0,5 mg', '0,4 mg']","TRILLERG 0,4MG/0,5MG 10ml COLLYRE "
+trimol cpr / 10,[],[],[],[],[],TRIMOL CPR/10
+tritazide 5/ 25 mg cpr sec / 28,['tritazide'],[],[],[],['5/ 25 mg'],TRITAZIDE  5/25MG CPR SEC/28
+tritazide 10 / 12.5 mg cpr / 28,['tritazide'],['28'],[],[],['10 / 12.5 mg'],TRITAZIDE 10/12.5MG CPR/28
+triveram 20 mg /5 mg /5 mg cpr / 30,['triveram'],['30'],[],[],['20 mg /5 mg /5 mg'],TRIVERAM 20MG/5MG/5MG CPR /30
+trousse p / laryngoscope,[],[],[],[],[],TROUSSE P/LARYNGOSCOPE
+trusopt dorzolamide collyre 20 mg / ml f /5 ml,"['dorzolamide', 'trusopt']",[],['collyre'],[],['20 mg / ml f /5 ml'],TRUSOPT Dorzolamide collyre 20mg/ml f/5ml
+turbovas 10 mg rosuvastatine bte / 30 microlabs,"['rosuvastatine', 'turbovas']","['microlabs', '30']",[],[],['10 mg'],TURBOVAS 10MG ROSUVASTATINE BTE/30 MICROLABS
+ulcizone 20 mg gelu / 14,['ulcizone'],['14'],['gelu'],[],['20 mg'],ULCIZONE 20MG GELU/14
+ultra - levure 250 sach / 10,['ultra - levure'],['10'],[],[],['250'],ULTRA-LEVURE 250 SACH/10
+ultra - levure gelule lyop / 20,[],['20'],['gelule'],[],[],ULTRA-LEVURE GELULE LYOP/20
+upsa c 1 g cpr eff / 10,[],[],[],[],[],UPSA C 1G CPR EFF/10
+utrogestan 200 mg caps / 15,['utrogestan'],"['caps', '15']",[],[],['200 mg'],UTROGESTAN 200MG CAPS/15
+uvedose 100000 ui amp buv bte /1,['uvedose'],['100000'],['amp'],['ui'],[],UVEDOSE 100000 UI AMP BUV BTE/1
+valmac a 160 / 10 mg valsartan amlodipine cp / 28 macleods,"['valsartan', 'amlodipine', 'valmac a']",['28'],['macleods'],[],"['10 mg', '160']",VALMAC A 160/10mg Valsartan Amlodipine cp/28 MACLEODS
+valmac a 160 /5 mg valsartan amlodipine cp / 28 macleods,"['valsartan', 'amlodipine', 'valmac a']",['28'],['macleods'],[],['160 /5 mg'],VALMAC A 160/5mg Valsartan Amlodipine cp/28 MACLEODS
+vancomycine hikma 500 mg pdr solv bte / 10,['vancomycine'],['10'],['solv'],[],['500 mg'],VANCOMYCINE HIKMA 500MG PDR SOLV BTE/10
+varoxa rivaroxaban 20 mg bte / 30,"['rivaroxaban', 'varoxa']",['30'],[],[],['20 mg'],VAROXA  Rivaroxaban 20MG bte/30
+varoxa 10 mg bte / 30 rivaroxaban,"['rivaroxaban', 'varoxa']",[],[],[],"['10 mg', '30']",VAROXA 10MG BTE/30 Rivaroxaban
+vaseline pot 75 ml diana,"['diana', 'vaseline']",['75 ml'],['pot'],[],[],VASELINE POT 75ML DIANA
+vaseline pure 80 g somalco,['vaseline'],[],[],[],['80 g'],VASELINE PURE 80G SOMALCO
+vastacare atorvastatine 40 mg bte / 30 m & s care,"['atorvastatine', 'vastacare']",['30'],[],[],['40 mg'],VASTACARE Atorvastatine 40mg BTE/30 M&S CARE
+vastarel od 80 mg lp gelules b / 30,['vastarel od'],[],['gelules'],['lp'],['80 mg'],VASTAREL OD 80MG LP GELULES B/30
+vegebom pom 7.5 g pm,['vegebom'],[],[],['pom'],['7.5'],VEGEBOM POM 7.5G PM
+vegebom secours pom 45 g mm,[],[],[],[],[],VEGEBOM SECOURS POM 45G MM
+ventomac salbutamol 100 mcg aerosol / 200 d macleods,"['ventomac', 'salbutamol']",['200'],['aerosol'],[],['100 mcg'],VENTOMAC Salbutamol 100mcg  aerosol /200D MACLEODS
+vermox susp 30 ml,['vermox'],['30 ml'],['susp'],[],[],VERMOX SUSP 30ML
+versitol retard 200 mg cpr / 30,['versitol retard'],['30'],[],[],['200 mg'],VERSITOL RETARD 200MG CPR/30
+verzol 400 mg cpr /1,['verzol'],[],[],[],['400 mg'],VERZOL 400MG CPR/1
+verzol susp buv 10 ml,['verzol'],['10 ml'],"['susp', 'buv']",[],[],VERZOL SUSP BUV 10ML
+vicks inhaler,[],[],['inhaler'],[],[],VICKS INHALER
+vicombil cpr / 60,['vicombil'],[],[],[],['60'],VICOMBIL CPR/60
+vicombil junior sp 200 ml,['vicombil junior'],['200 ml'],['sp'],[],[],VICOMBIL JUNIOR SP 200ML
+vilda denk 50 mg cpr b / 28,['vilda denk'],[],[],[],['50 mg'],VILDA DENK 50MG CPR B/28
+vildaril m 50 mg / 1000 mg cpr / 30,['vildaril'],['30'],[],[],"['1000 mg', '50 mg']",VILDARIL M 50MG/1000MG CPR/30
+vit b - denk cpr / 10 x 10,[],[],[],[],[],VIT B-DENK CPR/10X10
+vitam b complexe cpr / 30 ncpc,['vitam'],[],[],[],[],VITAM B COMPLEXE CPR/30 NCPC
+vitam b complexe sp fl / 100 ml ( ciron ),['vitam b complexe'],['100 ml'],['sp fl'],[],[],VITAM B COMPLEXE SP FL/100ML ( CIRON)
+vitam c 500 tamp cpr / 10 x 10 x 5 ncpc,['vitam'],[],['tamp'],[],['500'],VITAM C 500 TAMP CPR/10X10X5 NCPC
+vitamine b complexe sirop shifa 100 ml,"['vitamine b complexe', 'sirop']",['100 ml'],['shifa'],[],[],VITAMINE B COMPLEXE SIROP SHIFA 100ML
+vitamine c 250 mg cpr / 10 x 10 ncpc,['vitamine'],['10'],[],[],['250 mg'],VITAMINE C 250MG CPR/10X10 NCPC
+vitamine c 500 mg cpr sec bte /2 x 10 deska,['vitamine'],[],[],[],['500 mg'],VITAMINE C 500mg CPR SEC BTE/2X10 DESKA
+vitamine c 500 mg /5 ml inj / 10 ncpc,['vitamine'],['10'],[],[],['500 mg /5 ml'],VITAMINE C 500MG/5ML INJ/10 NCPC
+vitamine e 100 mg gelu / 10 x 10 deska,['vitamine e'],['10'],"['gelu', 'deska']",[],['100 mg'],VITAMINE E 100MG GELU/10X10 DESKA 
+vitamine k 1 ( k - one ) 10 mg / ml amp inj / 10 ciron drugs,['vitamine k 1 ( k - one'],[],['amp'],[],['10 mg / ml'],VITAMINE K1 (K-ONE) 10mg/ml amp inj/10 CIRON DRUGS
+vitamine k 1 2 mg chepla nn s inj / buv amp 0.2 ml bte /1,['vitamine k 1'],['0.2 ml'],['amp'],[],['2 mg'],VITAMINE K1 2MG CHEPLA NN S INJ/BUV AMP 0.2ML bte/1
+vitascorbol 500 ss tamp cpr / 24,['vitascorbol'],[],[],[],['500'],VITASCORBOL 500 SS TAMP CPR/24
+vivian gel 30 g ( diclofenac ),"['diclofenac', 'vivian gel']",[],[],[],['30 g'],VIVIAN GEL 30G  (Diclofenac)
+"vogalene 0,1 % solution buvable 150 ml",['vogalene'],['150 ml'],['solution'],[],"['0,1 %']","VOGALENE 0,1% solution buvable 150ml"
+vogalene 5 mg suppo b / 10,['vogalene'],[],['suppo'],[],['5 mg'],VOGALENE 5MG SUPPO B/10 
+"vogalene lyoc 7,5 mg bte / 16",['vogalene lyoc'],['16'],[],[],"['7,5 mg']","VOGALENE LYOC 7,5MG BTE/16"
+voltarene lp 75 mg cpr / 30,['voltarene'],['30'],['lp'],[],['75 mg'],VOLTARENE LP  75MG CPR/30
+voltfast 50 mg b /9 sach,['voltfast'],[],[],[],['50 mg'],VOLTFAST 50MG B/9 SACH
+voltinax diclo cpr / 20,['voltinax'],[],[],[],[],VOLTINAX DICLO CPR/20
+voltinax gel 30 g,['voltinax'],[],['gel'],[],['30 g'],VOLTINAX GEL 30G
+woods peppermint expectorant sp / 100 ml,[],['100 ml'],[],['sp'],[],WOODS PEPPERMINT EXPECTORANT SP/100ML
+"xalatan 0,005 % coll f / 2,5 ml",['xalatan'],[],"['coll f / 2,5 ml']",[],"['0,005 %']","XALATAN 0,005% COLL F/2,5ML"
+xarelto 15 mg bte / 14,['xarelto'],['14'],[],[],['15 mg'],XARELTO 15 MG BTE/14
+xarelto 20 mg cpr pell bte / 14,['xarelto'],['14'],[],[],['20 mg'],XARELTO 20mg  CPR PELL bte/14
+xatral lp 5 mg cpr / 56,['xatral lp'],[],[],[],['5 mg'],XATRAL LP  5MG CPR/56
+xonadine 120 mg bte 10 cp,['xonadine'],['10'],[],[],['120 mg'],XONADINE 120MG BTE 10 CP
+xyzall 5 mg cpr / 14,['xyzall'],[],[],[],['5 mg'],XYZALL 5MG CPR/14
+zaart 50 mg cpr bte / 10 * 10 cipla,['zaart'],[],[],[],['50 mg'],ZAART 50MG CPR BTE/10*10 CIPLA
+zaart - h cpr /3 x 10 ( cipla ),[],[],[],[],[],ZAART-H CPR/3X10 (CIPLA)
+zalain 300 mg ovule bte /1,['zalain'],[],[],['ovule'],['300 mg'],ZALAIN 300MG OVULE BTE/1
+zamadol p 37.5 mg / 325 mg tramadol paracetamol bte / 10,"['zamadol', 'paracetamol', 'tramadol']",[],[],[],"['37.5 mg', '10', '325 mg']",ZAMADOL P 37.5MG/325MG Tramadol Paracetamol bte/10
+zanextra 20 mg / 20 mg bte / 30,['zanextra'],['30'],[],[],['20 mg'],ZANEXTRA 20MG/20MG BTE/30
+zentel 4% susp buv 10 ml,['zentel'],['10 ml'],['susp'],[],['4%'],ZENTEL 4% SUSP BUV 10ML
+zentel 400 mg cpr /1,['zentel'],[],[],[],['400 mg'],ZENTEL 400MG CPR/1
+zinc 15 mg shifa cp dispersible bte / 100,['zinc'],[],['shifa'],[],['15 mg'],ZINC 15MG SHIFA CP DISPERSIBLE BTE/100
+zinc 25 mg cpr eff bte / 10 deska,['zinc'],['10'],[],[],['25 mg'],ZINC 25MG CPR EFF BTE/10 DESKA
+zocin 200 mg /5 ml susp fl / 15 ml,['zocin'],['15 ml'],['susp fl'],[],['200 mg /5 ml'],ZOCIN 200MG/5ML SUSP FL/15ML
+zocin 500 mg cpr /3,['zocin'],[],[],[],['500 mg'],ZOCIN 500MG CPR/3
+zyloric 100 mg cpr / 28,['zyloric'],['28'],[],[],['100 mg'],ZYLORIC 100MG CPR/28
+zyloric 200 mg cpr / 28,['zyloric'],['28'],[],[],['200 mg'],ZYLORIC 200MG CPR/28
+zyloric 300 mg cpr / 28,['zyloric'],['28'],[],[],['300 mg'],ZYLORIC 300MG CPR/28
+zymaduo 150 ui fl / 12 ml,['zymaduo'],['12 ml'],[],[],['150'],ZYMADUO 150UI FL/12ML
+zymaduo 300 ui gttes fl / 12 ml,['zymaduo'],['12 ml'],['gttes'],[],['300'],ZYMADUO 300UI GTTES FL/12ML
+zymafluor 0.50 mg cpr / 100,['zymafluor'],[],[],[],"['100', '0.50 mg']",ZYMAFLUOR 0.50MG CPR/100
+prix non contractuel susceptible de modification,[],[],[],[],[],Prix non contractuel susceptible de modification
